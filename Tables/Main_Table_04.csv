@@ -1,0 +1,11 @@
+Symbol,Interpretation,Unit,S0 mean [90% HDI],S1 mean [90% HDI]
+"Rbleb,0",Initial bleb resistance,mmHg·min/μL,"2.316 [1.947, 2.696]","2.343 [1.975, 2.692]"
+ΔRref,Reference resistance increment,mmHg·min/μL,"2.842 [1.576, 4.122]","2.836 [1.470, 4.131]"
+kref,Reference remodeling rate,day⁻¹,"0.013 [0.006, 0.020]","0.013 [0.006, 0.019]"
+γMMC,MMC concentration coefficient,(mg/mL)⁻¹,"2.441 [0.619, 4.532]","2.481 [0.517, 4.419]"
+ηinj,Injection route offset,log-resistance offset,"-0.114 [-0.613, 0.396]","-0.117 [-0.583, 0.417]"
+"G₀, XEN",Initial XEN bypass conductance,μL/min/mmHg,"0.616 [0.251, 0.977]","0.614 [0.243, 0.976]"
+"G₀, PF",Initial PreserFlo MicroShunt bypass conductance,μL/min/mmHg,"0.329 [0.000, 0.715]","0.303 [0.000, 0.664]"
+τleak,Bypass decay timescale,days,"13.129 [6.998, 19.452]","13.266 [7.261, 19.707]"
+ΔRsuture,Initial extra flap resistance,mmHg·min/μL,"5.497 [4.438, 6.687]","5.481 [4.340, 6.571]"
+τlysis,Flap relaxation timescale,days,"24.665 [16.306, 33.112]","24.745 [16.196, 33.283]"

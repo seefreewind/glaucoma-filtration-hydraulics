@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "largest_precision_level": 800,
+  "percentage_point_range_threshold": 0.5,
+  "variance_parameter_uncertainty": "not propagated",
+  "posterior_selections_and_eye_cohorts_varied": true
+}

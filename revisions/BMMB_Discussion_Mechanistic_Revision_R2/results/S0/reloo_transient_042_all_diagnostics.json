@@ -1,0 +1,17 @@
+{
+  "boundary": "S0",
+  "fit": "reloo_transient_042",
+  "chains": 4,
+  "draws_per_chain": 2000,
+  "max_rhat": 1.003757528214951,
+  "min_bulk": 913.2293312149767,
+  "min_tail": 2663.681260486896,
+  "divergences": 0,
+  "depth_hits": 0,
+  "min_bfmi": 0.5875594166111217,
+  "finite": true,
+  "worst_rhat": "tau_arm_k",
+  "worst_bulk": "tau_arm_k",
+  "worst_tail": "tau_arm_k",
+  "pass": true
+}

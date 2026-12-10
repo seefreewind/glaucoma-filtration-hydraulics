@@ -1,0 +1,44 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "platform": "macOS-26.4-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "jax": "0.10.2",
+    "jaxlib": "0.10.2",
+    "numpyro": "0.22.0",
+    "arviz": "0.23.4",
+    "pandas": "3.1.2",
+    "xarray": "2026.9.0"
+  },
+  "command": " .venv/bin/python",
+  "seed_contract": "full:620000 + boundary_index*10000 + model_index*1000; retry +17*attempt. LOSO:42000+model_index*1000+37*fold. exact LOO:31000+31*observation_index+model_index*1000. component repair:+17001; actual per-asset settings are authoritative.",
+  "source_files": 715,
+  "input_policy": "Original assets retained in place, content-addressed; final rehash mandatory.",
+  "project_runtime": ".venv/bin/python",
+  "design_precision": {
+    "final_key_cells": 12,
+    "joint_vectors": 800,
+    "paired_eyes_per_vector": 500,
+    "selection_seeds": [
+      202603,
+      202604,
+      202605
+    ],
+    "eye_seeds": [
+      880031,
+      880032,
+      880033
+    ],
+    "maximum_key_RD_repeat_range_pp": 0.31
+  },
+  "execution_status": {
+    "P0": "PASS_WITH_STRUCTURE_DEPENDENCE",
+    "mechanics": "EXECUTED",
+    "staged_design": "EXECUTED",
+    "independent_population_test": "NOT_EXECUTED: no eligible cohort",
+    "variance_parameter_uncertainty": "NOT_EXECUTED",
+    "release_dependent_feedback": "NOT_EXECUTED: unconstrained",
+    "manuscript_PDF": "NOT_EXECUTED: not requested"
+  }
+}

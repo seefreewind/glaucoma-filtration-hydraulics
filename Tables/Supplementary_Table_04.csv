@@ -1,0 +1,5 @@
+Boundary,contrast,ΔELPD,Observation SE,Joint LOSO ΔELPD,Study SE
+S0,transient-static,46.148,11.232,32.968,14.792
+S0,transient-ablation,36.082,11.115,29.021,15.134
+S1,transient-static,45.861,11.208,32.661,15.690
+S1,transient-ablation,35.722,11.077,28.677,16.172

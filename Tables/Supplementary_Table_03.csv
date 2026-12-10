@@ -1,0 +1,7 @@
+Boundary,Model,LOSO RMSE (mmHg),LOSO MAE (mmHg),LOSO coverage (fraction)
+S0,transient,1.827,1.367,0.860
+S0,static,2.337,1.833,0.840
+S0,ablation,2.401,1.891,0.890
+S1,transient,1.832,1.372,0.850
+S1,static,2.334,1.832,0.840
+S1,ablation,2.406,1.895,0.890

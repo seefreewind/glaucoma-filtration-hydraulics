@@ -1,0 +1,17 @@
+{
+  "boundary": "S1",
+  "fit": "reloo_ablation_015",
+  "chains": 4,
+  "draws_per_chain": 4000,
+  "max_rhat": 1.0026496030740921,
+  "min_bulk": 762.3737283519525,
+  "min_tail": 4633.241268896561,
+  "divergences": 0,
+  "depth_hits": 0,
+  "min_bfmi": 0.5239884525483279,
+  "finite": true,
+  "worst_rhat": "k_arm[11]",
+  "worst_bulk": "tau_arm_k",
+  "worst_tail": "k_arm[12]",
+  "pass": true
+}

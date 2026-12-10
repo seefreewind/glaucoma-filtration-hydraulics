@@ -1,0 +1,101 @@
+[
+  {
+    "boundary": "S0",
+    "fit": "reloo_static_072",
+    "previous": {
+      "boundary": "S0",
+      "fit": "reloo_static_072",
+      "chains": 4,
+      "draws_per_chain": 2000,
+      "max_rhat": 1.0048949782874987,
+      "min_bulk": 951.1734035289776,
+      "min_tail": 385.7443676205047,
+      "divergences": 0,
+      "depth_hits": 0,
+      "min_bfmi": 0.7420844029508573,
+      "finite": true,
+      "worst_rhat": "k_arm[8]",
+      "worst_bulk": "tau_arm_k",
+      "worst_tail": "k_arm[8]",
+      "pass": false
+    },
+    "repair_config": {
+      "seed": 51233,
+      "warmup": 2000,
+      "samples": 4000,
+      "chains": 4,
+      "target_accept": 0.99,
+      "max_tree_depth": 12,
+      "seconds": 33.661750078201294,
+      "boundary": "S0",
+      "model": "static"
+    },
+    "pass_all_parameter_components": true
+  },
+  {
+    "boundary": "S1",
+    "fit": "loso_ablation_2",
+    "previous": {
+      "boundary": "S1",
+      "fit": "loso_ablation_2",
+      "chains": 4,
+      "draws_per_chain": 2000,
+      "max_rhat": 1.0101272186462347,
+      "min_bulk": 619.1258714412796,
+      "min_tail": 1349.4376989081738,
+      "divergences": 0,
+      "depth_hits": 0,
+      "min_bfmi": 0.6359038253762757,
+      "finite": true,
+      "worst_rhat": "k_arm[9]",
+      "worst_bulk": "tau_arm_k",
+      "worst_tail": "r_flap_trab",
+      "pass": false
+    },
+    "repair_config": {
+      "seed": 61075,
+      "warmup": 2000,
+      "samples": 4000,
+      "chains": 4,
+      "target_accept": 0.99,
+      "max_tree_depth": 12,
+      "seconds": 40.30931305885315,
+      "boundary": "S1",
+      "model": "ablation"
+    },
+    "pass_all_parameter_components": true
+  },
+  {
+    "boundary": "S1",
+    "fit": "loso_ablation_3",
+    "previous": {
+      "boundary": "S1",
+      "fit": "loso_ablation_3",
+      "chains": 4,
+      "draws_per_chain": 4000,
+      "max_rhat": 1.0102959157615814,
+      "min_bulk": 474.16272817868764,
+      "min_tail": 3144.660161111748,
+      "divergences": 0,
+      "depth_hits": 0,
+      "min_bfmi": 0.5849437804908881,
+      "finite": true,
+      "worst_rhat": "k_arm[10]",
+      "worst_bulk": "k_arm[10]",
+      "worst_tail": "r_flap_trab",
+      "pass": false
+    },
+    "repair_config": {
+      "seed": 61146,
+      "warmup": 4000,
+      "samples": 8000,
+      "chains": 4,
+      "target_accept": 0.995,
+      "max_tree_depth": 12,
+      "seconds": 91.10655283927917,
+      "boundary": "S1",
+      "model": "ablation"
+    },
+    "pass_all_parameter_components": true
+  }
+]

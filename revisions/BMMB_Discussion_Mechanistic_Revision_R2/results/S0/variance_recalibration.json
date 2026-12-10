@@ -1,0 +1,130 @@
+{
+  "boundary": "S0",
+  "mean_posterior": "revisions/BMMB_Discussion_Mechanistic_Revision_R2/results/S0/transient_full.nc",
+  "n_sim_per_arm": 2000,
+  "V2a_UnimodalLogNormal": {
+    "model_name": "V2a_UnimodalLogNormal",
+    "use_encap_mixture": false,
+    "k_params": 6,
+    "params": {
+      "sigma_log_qin": 0.45616920567737923,
+      "sigma_log_r0": 1.4714252745899765,
+      "sigma_log_rmax": 0.1056159203467002,
+      "sigma_log_suture": 1.0611835496978808,
+      "sigma_log_leak": 1.0360415912296808,
+      "sigma_meas": 1.419991007191201
+    },
+    "optimizer_success": true,
+    "optimizer_message": "Optimization terminated successfully.",
+    "objective": 1179.4865567378213,
+    "bounds": {
+      "sigma_log_qin": [
+        0.05,
+        0.7
+      ],
+      "sigma_log_r0": [
+        0.05,
+        1.8
+      ],
+      "sigma_log_rmax": [
+        0.05,
+        1.8
+      ],
+      "sigma_log_suture": [
+        0.1,
+        2.0
+      ],
+      "sigma_log_leak": [
+        0.1,
+        1.5
+      ],
+      "sigma_meas": [
+        0.85,
+        1.75
+      ]
+    },
+    "boundary_hits": [],
+    "zero_boundary_hits": true,
+    "chi2_loglik": -1175.31,
+    "aic": 2362.63,
+    "bic": 2378.26,
+    "sd_rmse_mmhg": 2.065,
+    "calibration_slope": 0.175,
+    "calibration_intercept": 5.193,
+    "spearman_rho": 0.453,
+    "spearman_p": 0.0,
+    "raw_neg_iop_pct": 0.01064
+  },
+  "V2b_EncapsulationMixture": {
+    "model_name": "V2b_EncapsulationMixture",
+    "use_encap_mixture": true,
+    "k_params": 9,
+    "params": {
+      "sigma_log_qin": 0.3855507759616487,
+      "sigma_log_r0": 1.331572073562802,
+      "sigma_log_rmax": 0.10876386024084833,
+      "sigma_log_suture": 1.354490621555228,
+      "sigma_log_leak": 1.152851937432601,
+      "sigma_meas": 1.3266649533553463,
+      "logit_p_encap_ref": -3.1900676866903743,
+      "beta_encap_mmc": 6.727699354419795,
+      "encap_rmax_mult": 18.621014462087626
+    },
+    "optimizer_success": true,
+    "optimizer_message": "Optimization terminated successfully.",
+    "objective": 1095.5438070311006,
+    "bounds": {
+      "sigma_log_qin": [
+        0.05,
+        0.7
+      ],
+      "sigma_log_r0": [
+        0.05,
+        1.8
+      ],
+      "sigma_log_rmax": [
+        0.05,
+        1.8
+      ],
+      "sigma_log_suture": [
+        0.1,
+        2.0
+      ],
+      "sigma_log_leak": [
+        0.1,
+        1.5
+      ],
+      "sigma_meas": [
+        0.85,
+        1.75
+      ],
+      "logit_p_encap_ref": [
+        -4.5,
+        0.2
+      ],
+      "beta_encap_mmc": [
+        -2.0,
+        10.0
+      ],
+      "encap_rmax_mult": [
+        2.0,
+        20.0
+      ]
+    },
+    "boundary_hits": [],
+    "zero_boundary_hits": true,
+    "chi2_loglik": -1088.08,
+    "aic": 2194.16,
+    "bic": 2217.6,
+    "sd_rmse_mmhg": 1.993,
+    "calibration_slope": 0.22,
+    "calibration_intercept": 4.842,
+    "spearman_rho": 0.515,
+    "spearman_p": 0.0,
+    "raw_neg_iop_pct": 0.00243
+  },
+  "delta_aic_like": -168.47000000000025,
+  "delta_working_loglik": 87.23000000000002,
+  "uncertainty": "conditional plug-in variance parameters; not posterior propagation",
+  "caveat": "chi-square SD working likelihood does not identify longitudinal dependence or prove a mixture; V2b is not exactly nested under the retained positive mixture bounds"
+}

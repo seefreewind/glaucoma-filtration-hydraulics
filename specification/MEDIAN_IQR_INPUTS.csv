@@ -1,0 +1,8 @@
+study_id,arm_id,time_day,reported_location,original_statistic,input_q1,input_q3,input_n,implemented_location,implemented_sd,source
+ALHABASH_2025_40932893,ARM1_PF_05MMC_SPONGE,0,26,median and IQR,23,33,45,reported median retained as mean approximation; no three-quantile mean formula,(Q3-Q1)/1.3489795,src/extract_oa_seed_arms.py: Al Habash visit literals
+ALHABASH_2025_40932893,ARM1_PF_05MMC_SPONGE,1,8,median and IQR,7,10,45,reported median retained as mean approximation; no three-quantile mean formula,(Q3-Q1)/1.3489795,src/extract_oa_seed_arms.py: Al Habash visit literals
+ALHABASH_2025_40932893,ARM1_PF_05MMC_SPONGE,7,9,median and IQR,7,10,45,reported median retained as mean approximation; no three-quantile mean formula,(Q3-Q1)/1.3489795,src/extract_oa_seed_arms.py: Al Habash visit literals
+ALHABASH_2025_40932893,ARM1_PF_05MMC_SPONGE,30,10,median and IQR,8,14,45,reported median retained as mean approximation; no three-quantile mean formula,(Q3-Q1)/1.3489795,src/extract_oa_seed_arms.py: Al Habash visit literals
+ALHABASH_2025_40932893,ARM1_PF_05MMC_SPONGE,90,10,median and IQR,8.3,14,38,reported median retained as mean approximation; no three-quantile mean formula,(Q3-Q1)/1.3489795,src/extract_oa_seed_arms.py: Al Habash visit literals
+ALHABASH_2025_40932893,ARM1_PF_05MMC_SPONGE,180,10,median and IQR,8,14,36,reported median retained as mean approximation; no three-quantile mean formula,(Q3-Q1)/1.3489795,src/extract_oa_seed_arms.py: Al Habash visit literals
+ALHABASH_2025_40932893,ARM1_PF_05MMC_SPONGE,365,10,median and IQR,9,14,30,reported median retained as mean approximation; no three-quantile mean formula,(Q3-Q1)/1.3489795,src/extract_oa_seed_arms.py: Al Habash visit literals

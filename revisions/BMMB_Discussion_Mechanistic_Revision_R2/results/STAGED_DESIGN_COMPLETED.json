@@ -1,0 +1,1 @@
+{"primary_cells": 1024, "precision_anchor_cells": 128, "robustness_cells": 896, "monte_carlo_replicates": 3, "status": "executed; precision review still required", "heterogeneity_parameter_uncertainty": "not propagated; conditional intervals", "flow_feedback": "NOT_EXECUTED: unconstrained release-to-remodeling transfer not identified"}

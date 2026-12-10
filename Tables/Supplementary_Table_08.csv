@@ -1,0 +1,13 @@
+Boundary,Seal,Release day (day),Early event (%),Late control (%),Early-event-free and late-control (%),Composite difference (pp)
+S0,ideal,1,18.303,75.933,63.215,0.000
+S0,ideal,21,11.111,75.933,69.232,6.017
+S0,ideal,30,5.162,75.933,73.399,10.184
+S0,Posterior bypass,1,20.576,75.924,61.122,0.000
+S0,Posterior bypass,21,12.790,75.924,67.854,6.732
+S0,Posterior bypass,30,6.930,75.924,72.139,11.017
+S1,ideal,1,26.326,72.582,56.202,0.000
+S1,ideal,21,18.362,72.582,63.269,7.067
+S1,ideal,30,10.893,72.582,68.565,12.363
+S1,Posterior bypass,1,28.506,72.569,54.121,0.000
+S1,Posterior bypass,21,19.950,72.569,61.902,7.781
+S1,Posterior bypass,30,12.834,72.569,67.218,13.096

@@ -1,0 +1,8 @@
+material,candidate_inclusion,rights_status,action_before_release
+Extracted clinical aggregates,Included,"Public release authorized; author-created compilation CC BY 4.0 with source attribution, to extent of authors rights",Retain exact source anchors; no original articles relicensed
+Published hydraulic summaries,Included,Source-derived factual values; author-created compilation CC BY 4.0,Retain source attribution; no copied original figures or articles
+Original analysis and plotting code,Included,MIT authorized by user,Retain LICENSE
+Environment/package metadata,Included,Version records; packages not vendored,Install dependencies under their licences
+Original full papers / full-text transcriptions,Excluded,Third-party copyright,Do not publish without permission
+Bulk posterior arrays,Not in journal ZIP,"Author-generated, optional protected local archive",Select repository assets after author authorization
+New plots and manuscript,Plotting data/code included; manuscript excluded,Author-created data/documentation CC BY 4.0; original code MIT,No manuscript upload in this release

@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "primary_data": {
+    "studies": 9,
+    "arms": 17,
+    "eyes": 1648,
+    "baseline_anchors": 17,
+    "postoperative_likelihood_rows": 100
+  },
+  "accepted_fit_assets_all_component_gates": 85,
+  "cross_validation": [
+    {
+      "boundary": "S0",
+      "model": "transient",
+      "exact_refits": 4,
+      "loso_folds": 9
+    },
+    {
+      "boundary": "S0",
+      "model": "static",
+      "exact_refits": 3,
+      "loso_folds": 9
+    },
+    {
+      "boundary": "S0",
+      "model": "ablation",
+      "exact_refits": 8,
+      "loso_folds": 9
+    },
+    {
+      "boundary": "S1",
+      "model": "transient",
+      "exact_refits": 4,
+      "loso_folds": 9
+    },
+    {
+      "boundary": "S1",
+      "model": "static",
+      "exact_refits": 0,
+      "loso_folds": 9
+    },
+    {
+      "boundary": "S1",
+      "model": "ablation",
+      "exact_refits": 6,
+      "loso_folds": 9
+    }
+  ],
+  "primary_design_cells": 1024,
+  "precision_anchor_cells": 128,
+  "final_800_vector_key_cells": 12,
+  "robustness_cells": 896,
+  "endpoint_decomposition_rows": 280,
+  "late_paths_identical_elementwise": true,
+  "matched_release_benefit_arises_only_from_early_event_component_in_this_model": true,
+  "full_trajectory_derivative_tests": {
+    "max_resistance_derivative_error": 2.1667201366426525e-10,
+    "max_whole_eye_derivative_error": 2.837174051251168e-09,
+    "posterior_draws_per_boundary": 8000,
+    "full_joint_posterior_preserved": true
+  },
+  "contract_hash_unchanged": true,
+  "intervals": "conditional on fitted variance coefficients and declared model structure",
+  "phase_C_E_execution": "completed",
+  "word_layout_QA": "not part of draft-content revision"
+}

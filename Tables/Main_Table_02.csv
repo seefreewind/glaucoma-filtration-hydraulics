@@ -1,0 +1,5 @@
+Boundary,Comparator,Observation-level corrected ΔELPD ± SE,Study-level joint LOSO ΔELPD ± SE
+S0,vs static,46.15 ± 11.23,32.97 ± 14.79
+S0,vs ablation,36.08 ± 11.11,29.02 ± 15.13
+S1,vs static,45.86 ± 11.21,32.66 ± 15.69
+S1,vs ablation,35.72 ± 11.08,28.68 ± 16.17

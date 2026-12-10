@@ -1,0 +1,315 @@
+{
+  "blocks": {
+    "Block_A_PreserFlo": {
+      "label": "PreserFlo vs Trabeculectomy & MMC dose contrast",
+      "pubmed_hits": 145,
+      "pubmed_fetched_ids": 120,
+      "epmc_hits": null
+    },
+    "Block_B_XEN45": {
+      "label": "XEN 45 vs Trabeculectomy / PreserFlo",
+      "pubmed_hits": 132,
+      "pubmed_fetched_ids": 120,
+      "epmc_hits": 599
+    },
+    "Block_C_XEN63": {
+      "label": "XEN 63 lumen contrast",
+      "pubmed_hits": 7,
+      "pubmed_fetched_ids": 7,
+      "epmc_hits": null
+    },
+    "Block_D_Trab_MMC": {
+      "label": "Trabeculectomy MMC dose/route RCTs",
+      "pubmed_hits": 22,
+      "pubmed_fetched_ids": 22,
+      "epmc_hits": null
+    }
+  },
+  "total_dedup_pmids": 254,
+  "total_screened_candidates": 96,
+  "tier1_count": 25,
+  "tier2_count": 42,
+  "tier3_count": 29,
+  "oa_with_pmcid_count": 41,
+  "oa_xml_attempted": 25,
+  "oa_xml_with_tables": 24,
+  "manual_queue_count": 30,
+  "oa_harvest_log": [
+    {
+      "pmcid": "PMC12072714",
+      "n_tables": 2,
+      "has_body": true,
+      "study_id": "BERTOLANI_2025_40364226",
+      "pmid": "40364226",
+      "doi": "10.3390/jcm14093195",
+      "priority_tier": 1,
+      "procedures_covered": "XEN63",
+      "title": "Efficacy and Safety of Ab Externo Open Conjunctiva XEN\u00ae 63 \u00b5m Implantation with a 30G Needle Scleral Tract in Primary Open-Angle Glaucoma."
+    },
+    {
+      "pmcid": "PMC10409639",
+      "n_tables": 1,
+      "has_body": true,
+      "study_id": "VOYKOV_2023_37564158",
+      "pmid": "37564158",
+      "doi": "10.2147/OPTH.S423519",
+      "priority_tier": 1,
+      "procedures_covered": "XEN45;XEN63",
+      "title": "New XEN63 Gel Stent Implantation in Open-Angle Glaucoma: A Two-Year Follow-Up Pilot Study."
+    },
+    {
+      "pmcid": "PMC13271431",
+      "n_tables": 5,
+      "has_body": true,
+      "study_id": "DEFRANCESCO_2026_42311276",
+      "pmid": "42311276",
+      "doi": "10.2147/OPTH.S603751",
+      "priority_tier": 2,
+      "procedures_covered": "PreserFlo;XEN63",
+      "title": "Comparative Outcomes of Standalone Xen63 Gel Stent and Preserflo Microshunt Implantation: A Multicenter Study."
+    },
+    {
+      "pmcid": "PMC11724825",
+      "n_tables": 3,
+      "has_body": true,
+      "study_id": "MAJTANOVA_2025_39576486",
+      "pmid": "39576486",
+      "doi": "10.1007/s40123-024-01074-y",
+      "priority_tier": 1,
+      "procedures_covered": "PreserFlo",
+      "title": "One-Year Comparison of Efficacy and Safety of PreserFlo MicroShunt with Mitomycin C Applied by Sub-Tenon Injection Versus Sponge."
+    },
+    {
+      "pmcid": "PMC13615904",
+      "n_tables": 4,
+      "has_body": true,
+      "study_id": "KATAKAMI_2026_42217148",
+      "pmid": "42217148",
+      "doi": "10.1007/s10384-026-01374-9",
+      "priority_tier": 2,
+      "procedures_covered": "PreserFlo;Trab",
+      "title": "Comparison of one-year postoperative outcomes between PreserFlo MicroShunt and trabeculectomy in Japanese patients with open angle glaucoma: a retrospective cohort study using propensity score matching."
+    },
+    {
+      "pmcid": "PMC13430828",
+      "n_tables": 5,
+      "has_body": true,
+      "study_id": "FIORE_2026_42547866",
+      "pmid": "42547866",
+      "doi": "10.1186/s12886-026-05160-6",
+      "priority_tier": 2,
+      "procedures_covered": "PreserFlo;Trab",
+      "title": "Longitudinal OCT changes of the peripapillary RNFL after different glaucoma interventions - a comparative study."
+    },
+    {
+      "pmcid": "PMC13505109",
+      "n_tables": 6,
+      "has_body": true,
+      "study_id": "NASYROV_2026_42638101",
+      "pmid": "42638101",
+      "doi": "10.1186/s12886-026-05254-1",
+      "priority_tier": 2,
+      "procedures_covered": "PreserFlo;XEN45",
+      "title": "Achieving low intraocular pressure in normal-tension glaucoma with the Preserflo MicroShunt: comparison with primary open-angle glaucoma and the XEN-45 Gel Stent."
+    },
+    {
+      "pmcid": "PMC13803932",
+      "n_tables": 3,
+      "has_body": true,
+      "study_id": "PAPAZOGLOU_2026_43091098",
+      "pmid": "43091098",
+      "doi": "10.3390/jcm15229065",
+      "priority_tier": 2,
+      "procedures_covered": "PreserFlo;XEN45",
+      "title": "XEN45 Gel Stent Versus PRESERFLO MicroShunt: Two-Year Real-World Outcomes from a Swiss Single Center."
+    },
+    {
+      "pmcid": "PMC12249493",
+      "n_tables": 2,
+      "has_body": true,
+      "study_id": "JIN_2025_40648800",
+      "pmid": "40648800",
+      "doi": "10.3390/jcm14134426",
+      "priority_tier": 1,
+      "procedures_covered": "XEN45",
+      "title": "Comparison of XEN45 Gel Stent Outcomes in Glaucoma: Ab Externo Open-Conjunctiva Approach with Ologen vs. Ab Interno Closed-Conjunctiva Approach."
+    },
+    {
+      "pmcid": "PMC9410303",
+      "n_tables": 4,
+      "has_body": true,
+      "study_id": "BRAVETTI_2022_36013021",
+      "pmid": "36013021",
+      "doi": "10.3390/jcm11164784",
+      "priority_tier": 1,
+      "procedures_covered": "XEN45",
+      "title": "Outcomes of Deep Sclerectomy following Failed XEN Gel Stent Implantation in Open-Angle Glaucoma: A Prospective Study."
+    },
+    {
+      "pmcid": "PMC13636062",
+      "n_tables": 3,
+      "has_body": true,
+      "study_id": "TAN_2026_42835583",
+      "pmid": "42835583",
+      "doi": "10.1016/j.xops.2026.101382",
+      "priority_tier": 2,
+      "procedures_covered": "XEN45;Trab",
+      "title": "Win Ratios in Ophthalmology-a Hierarchical Metric to Evaluate Adverse Outcomes in Comparative Studies."
+    },
+    {
+      "pmcid": "PMC12780358",
+      "n_tables": 3,
+      "has_body": true,
+      "study_id": "ABDELHAFEEZ_2025_41523175",
+      "pmid": "41523175",
+      "doi": "10.5005/jp-journals-10078-1500",
+      "priority_tier": 1,
+      "procedures_covered": "Trab",
+      "title": "Sponge Application of Mitomycin C vs Sub-Tenon Injection in Trabeculectomy: A Randomized Controlled Trial."
+    },
+    {
+      "pmcid": "PMC10965933",
+      "n_tables": 0,
+      "has_body": false,
+      "note": "PMC full-text XML restricted/unavailable",
+      "study_id": "MAHESHWARI_2024_37968512",
+      "pmid": "37968512",
+      "doi": "10.1038/s41433-023-02816-1",
+      "priority_tier": 1,
+      "procedures_covered": "Trab",
+      "title": "Long-term outcomes of Mitomycin-C augmented trabeculectomy using subconjunctival injections versus soaked sponges: a randomised controlled trial."
+    },
+    {
+      "pmcid": "PMC12609625",
+      "n_tables": 4,
+      "has_body": true,
+      "study_id": "KOTHARI_2025_41226881",
+      "pmid": "41226881",
+      "doi": "10.3390/jcm14217484",
+      "priority_tier": 2,
+      "procedures_covered": "PreserFlo;Trab",
+      "title": "Primary PreserFlo MicroShunt Versus Trabeculectomy: Effectiveness and Safety in the Real World."
+    },
+    {
+      "pmcid": "PMC12417707",
+      "n_tables": 5,
+      "has_body": true,
+      "study_id": "ALHABASH_2025_40932893",
+      "pmid": "40932893",
+      "doi": "10.2147/OPTH.S551700",
+      "priority_tier": 2,
+      "procedures_covered": "PreserFlo;Trab",
+      "title": "Safety and Efficacy of Preserflo Microshunt in Different Subtypes of Glaucoma."
+    },
+    {
+      "pmcid": "PMC11765877",
+      "n_tables": 2,
+      "has_body": true,
+      "study_id": "BOURAUEL_2025_39860513",
+      "pmid": "39860513",
+      "doi": "10.3390/jcm14020507",
+      "priority_tier": 2,
+      "procedures_covered": "PreserFlo;Trab",
+      "title": "Short-Term Safety and Efficacy of PreserFlo\u2122 Microshunt in Patients with Refractory Intraocular Pressure Elevation After Dexamethasone Implant Intravitreal Injection."
+    },
+    {
+      "pmcid": "PMC11856050",
+      "n_tables": 5,
+      "has_body": true,
+      "study_id": "PARK_2025_39715709",
+      "pmid": "39715709",
+      "doi": "10.3341/kjo.2024.0091",
+      "priority_tier": 2,
+      "procedures_covered": "XEN45;Trab",
+      "title": "Clinical Outcomes of XEN45 Gel Stent Implantation (Ab Externo, Open Conjunctival Approach) versus Trabeculectomy: A Real-World Study."
+    },
+    {
+      "pmcid": "PMC12780353",
+      "n_tables": 3,
+      "has_body": true,
+      "study_id": "APPLEBAUM_2025_41523177",
+      "pmid": "41523177",
+      "doi": "10.5005/jp-journals-10078-1493",
+      "priority_tier": 2,
+      "procedures_covered": "XEN45;Trab",
+      "title": "Surgical Outcome Comparison of Open Conjunctival Ab Externo Xen 45 Gel Stent Implantation vs Trabeculectomy in Open-angle Glaucoma."
+    },
+    {
+      "pmcid": "PMC11377475",
+      "n_tables": 1,
+      "has_body": true,
+      "study_id": "NEUBAUER_2024_38625448",
+      "pmid": "38625448",
+      "doi": "10.1007/s00417-024-06479-w",
+      "priority_tier": 2,
+      "procedures_covered": "PreserFlo;XEN45;Trab",
+      "title": "Histopathological findings of failed blebs after microinvasive bleb surgery with the XEN Gel Stent and Preserflo MicroShunt."
+    },
+    {
+      "pmcid": "PMC11226636",
+      "n_tables": 2,
+      "has_body": true,
+      "study_id": "RAUCHEGGER_2024_38548944",
+      "pmid": "38548944",
+      "doi": "10.1038/s41433-024-03042-z",
+      "priority_tier": 2,
+      "procedures_covered": "XEN45;Trab",
+      "title": "Three-year clinical outcome of XEN45 Gel Stent implantation versus trabeculectomy in patients with open angle glaucoma."
+    },
+    {
+      "pmcid": "PMC11576342",
+      "n_tables": 1,
+      "has_body": true,
+      "study_id": "PIRANI_2024_39575129",
+      "pmid": "39575129",
+      "doi": "10.5005/jp-journals-10078-1443",
+      "priority_tier": 2,
+      "procedures_covered": "PreserFlo;XEN45",
+      "title": "Ab Externo Transconjunctival XEN\u00ae 45 Gel Stent Implantation: Efficacy and Safety of a New Surgical Technique."
+    },
+    {
+      "pmcid": "PMC10155172",
+      "n_tables": 4,
+      "has_body": true,
+      "study_id": "JAMKE_2023_37133501",
+      "pmid": "37133501",
+      "doi": "10.1007/s00417-023-06075-4",
+      "priority_tier": 2,
+      "procedures_covered": "PreserFlo;Trab",
+      "title": "PRESERFLO \u2122 MicroShunt versus trabeculectomy: 1-year results on efficacy and safety."
+    },
+    {
+      "pmcid": "PMC10734133",
+      "n_tables": 6,
+      "has_body": true,
+      "study_id": "GUBSER_2023_38124210",
+      "pmid": "38124210",
+      "doi": "10.1186/s40662-023-00369-8",
+      "priority_tier": 2,
+      "procedures_covered": "PreserFlo;Trab",
+      "title": "PRESERFLO MicroShunt implantation versus trabeculectomy for primary open-angle glaucoma: a two-year follow-up study."
+    },
+    {
+      "pmcid": "PMC10141576",
+      "n_tables": 3,
+      "has_body": true,
+      "study_id": "NOBL_2023_37109334",
+      "pmid": "37109334",
+      "doi": "10.3390/jcm12083000",
+      "priority_tier": 2,
+      "procedures_covered": "PreserFlo;Trab",
+      "title": "One-Year Outcomes of PreserfloTM MicroShunt Implantation versus Trabeculectomy for Pseudoexfoliation Glaucoma."
+    },
+    {
+      "pmcid": "PMC10946756",
+      "n_tables": 5,
+      "has_body": true,
+      "study_id": "VUKMIROVIC_2023_36287080",
+      "pmid": "36287080",
+      "doi": "10.1111/ceo.14181",
+      "priority_tier": 2,
+      "procedures_covered": "XEN45;Trab",
+      "title": "Outcomes of 45 \u03bcm gelatin stent surgery over 24-month follow-up."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Boundary,Model,converged,"Fitted RMSE, all (mmHg)",Early fitted RMSE (mmHg),Late fitted RMSE (mmHg),Maximum R̂
+S0,transient,True,0.877,1.110,0.715,1.004
+S0,static,True,1.577,2.332,0.942,1.003
+S0,ablation,True,1.274,1.793,0.859,1.006
+S1,transient,True,0.879,1.116,0.716,1.006
+S1,static,True,1.587,2.350,0.947,1.003
+S1,ablation,True,1.271,1.789,0.858,1.003

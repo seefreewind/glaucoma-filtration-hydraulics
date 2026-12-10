@@ -1,0 +1,7 @@
+Boundary,Model,Minimum bulk ESS,Minimum tail ESS,divergences,Tree depth hits,Corrected ELPD
+S0,transient,1037.991,2261.166,0,0,-151.644
+S0,static,1328.732,502.618,0,0,-197.791
+S0,ablation,616.464,4110.169,0,0,-187.726
+S1,transient,933.604,2333.315,0,0,-151.933
+S1,static,1563.119,1585.000,0,0,-197.794
+S1,ablation,699.248,4624.715,0,0,-187.655

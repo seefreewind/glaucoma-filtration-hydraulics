@@ -1,0 +1,5 @@
+Boundary,Model,SD intercept (mmHg),Negative noisy IOP (%),Optimizer success,Boundary hits
+S0,V2a,5.193,0.011,True,0
+S0,V2b,4.842,0.002,True,0
+S1,V2a,5.235,0.041,True,0
+S1,V2b,4.889,0.012,True,0

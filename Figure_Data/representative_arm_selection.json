@@ -1,0 +1,9 @@
+{
+  "rule": "maximize number of postoperative visits, then time span, then lexicographic arm ID; evaluated without predictions",
+  "arms": [
+    "ARM1_XEN45_02MMC_INJ",
+    "GHANBARNIA_XEN63_MixedMMC",
+    "BECKERS_PreserFlo_MMC02_Sponge",
+    "MAHESHWARI_Trab_MMC02_Injection"
+  ]
+}

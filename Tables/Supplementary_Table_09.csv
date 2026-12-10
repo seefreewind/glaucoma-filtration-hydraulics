@@ -1,0 +1,13 @@
+Boundary,Seal,Release day (day),Low-6 burden (mmHg·day),High-18 burden (mmHg·day),High-21 burden (mmHg·day)
+S0,ideal,1,3.897,7.250,3.657
+S0,ideal,21,1.123,14.072,6.661
+S0,ideal,30,0.539,17.618,8.251
+S0,Posterior bypass,1,5.225,7.105,3.592
+S0,Posterior bypass,21,1.884,10.982,5.276
+S0,Posterior bypass,30,1.235,13.698,6.479
+S1,ideal,1,10.985,6.711,3.258
+S1,ideal,21,4.355,13.330,6.095
+S1,ideal,30,2.504,16.769,7.598
+S1,Posterior bypass,1,12.654,6.572,3.198
+S1,Posterior bypass,21,5.972,10.386,4.804
+S1,Posterior bypass,30,4.095,13.030,5.942

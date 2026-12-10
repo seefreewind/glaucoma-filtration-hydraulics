@@ -1,0 +1,46 @@
+{
+  "title": "Time-dependent hydraulic resistance and geometric sensitivity in glaucoma filtration surgery — code and aggregate data",
+  "upload_type": "software",
+  "description": "Research code, extracted aggregate clinical calibration data, source/parameter provenance, saved predictive and diagnostic results, and plotting/verification workflows. The calibration dataset contains nine studies, 17 arms and 1,648 analysed baseline eyes (not unique patients), with 17 anchors and 100 postoperative observations. Level 1 result verification is tested without refitting; Level 2/3 commands are supplied but not rerun. Bulk posterior arrays and third-party full papers are excluded. Incomplete dispersion calibration, mean displacement and lack of independent population validation constrain individual-risk interpretation. Original code: MIT. Author-created aggregate data compilations/results/documentation: CC BY 4.0, to the extent of authors’ rights, with source attribution; original articles are not relicensed.",
+  "creators": [
+    {
+      "name": "Xu, Sisi",
+      "affiliation": "The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
+    },
+    {
+      "name": "Zhang, Yu",
+      "affiliation": "The Second Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
+    },
+    {
+      "name": "Zeng, Tiantian",
+      "affiliation": "The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
+    },
+    {
+      "name": "Liu, Jiechen",
+      "affiliation": "The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
+    },
+    {
+      "name": "Qiu, Ling",
+      "affiliation": "The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China",
+      "orcid": "0009-0007-3662-5124"
+    }
+  ],
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "glaucoma",
+    "filtration surgery",
+    "hydraulic resistance",
+    "biomechanics",
+    "Bayesian modeling",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/seefreewind/glaucoma-filtration-hydraulics",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

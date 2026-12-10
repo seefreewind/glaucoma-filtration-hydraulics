@@ -1,0 +1,5 @@
+Seal,Intersection all four primary settings,union,Intersection over union
+ideal,16,17,0.941
+Posterior bypass,17,19,0.895
+0.5× bypass,17,18,0.944
+2× bypass,18,21,0.857

@@ -1,0 +1,17 @@
+{
+  "boundary": "S0",
+  "fit": "static_full",
+  "chains": 4,
+  "draws_per_chain": 2000,
+  "max_rhat": 1.0030262624215764,
+  "min_bulk": 1287.8905379878192,
+  "min_tail": 446.2648287157367,
+  "divergences": 0,
+  "depth_hits": 0,
+  "min_bfmi": 0.7660340827745868,
+  "finite": true,
+  "worst_rhat": "delta_r_ref",
+  "worst_bulk": "k_arm[11]",
+  "worst_tail": "k_arm[8]",
+  "pass": true
+}

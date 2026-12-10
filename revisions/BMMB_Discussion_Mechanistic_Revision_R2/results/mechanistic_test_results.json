@@ -1,0 +1,6 @@
+{
+  "max_resistance_derivative_error": 2.1667201366426525e-10,
+  "max_whole_eye_derivative_error": 2.837174051251168e-09,
+  "posterior_draws_per_boundary": 8000,
+  "full_joint_posterior_preserved": true
+}

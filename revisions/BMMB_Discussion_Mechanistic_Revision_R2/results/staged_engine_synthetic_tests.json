@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "inputs": "synthetic means, archived variance coefficients for numeric stress only",
+  "matched_equal_R_gives_identical_paths": true,
+  "late_paths_equal_elementwise": true,
+  "joint_cells_sum100": true,
+  "S1_lower_or_equal": true,
+  "no_pressure_clipping": true,
+  "not_formal_design_result": true
+}

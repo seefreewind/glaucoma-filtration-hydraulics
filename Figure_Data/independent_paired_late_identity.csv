@@ -1,0 +1,3 @@
+boundary,latent_max_abs_diff,observed_max_abs_diff,B_mismatches,individual_trajectories,late_visits
+S0,0.0,0.0,0,400000,5
+S1,0.0,0.0,0,400000,5

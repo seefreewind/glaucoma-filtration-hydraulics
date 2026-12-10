@@ -1,0 +1,17 @@
+{
+  "boundary": "S0",
+  "fit": "loso_ablation_0",
+  "chains": 4,
+  "draws_per_chain": 4000,
+  "max_rhat": 1.0098612749813483,
+  "min_bulk": 464.1319718319566,
+  "min_tail": 2783.7378279219247,
+  "divergences": 0,
+  "depth_hits": 0,
+  "min_bfmi": 0.4935386487571942,
+  "finite": true,
+  "worst_rhat": "k_arm[7]",
+  "worst_bulk": "k_arm[7]",
+  "worst_tail": "r_flap_trab",
+  "pass": true
+}

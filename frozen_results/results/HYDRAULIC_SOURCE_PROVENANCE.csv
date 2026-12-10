@@ -1,0 +1,59 @@
+source,line,origin_type,source_text
+src/dense_release_validation.py,21,runtime SI formula via src.physics,"rsh=np.full_like(t,ie.hagen_poiseuille_resistance_clinical(70.,8.5)) if fixed else np.where(t<open_day,5.589439,1.352365)"
+src/patch_gate3b_hygiene.py,145,rounded .75-mPa-s historical constant,"r_dev_t = np.where(t_row < open_d, 5.589439, 1.352365)"
+src/insilico_engine.py,25,context match; not necessarily a hydraulic constant,"get_device_resistance,"
+src/insilico_engine.py,26,runtime SI formula via src.physics,"hagen_poiseuille_resistance_clinical,"
+src/insilico_engine.py,114,rounded .75-mPa-s historical constant,"smart_r_early: float = 5.589439,"
+src/insilico_engine.py,115,rounded .75-mPa-s historical constant,"smart_r_late: float = 1.352365,"
+src/insilico_engine.py,166,runtime SI formula via src.physics,"r_shunt = float(hagen_poiseuille_resistance_clinical(diameter_um, length_mm))"
+src/fix_variance_crn.py,31,context match; not necessarily a hydraulic constant,"get_device_resistance,"
+src/fix_variance_crn.py,106,runtime SI formula via src.physics,r_shunt = float(get_device_resistance(proc))
+src/fix_variance_crn.py,162,context match; not necessarily a hydraulic constant,"- 0.5 * ((math.log(vp[""sigma_log_r0""]) - math.log(0.75)) / 0.55) ** 2"
+src/external_validation.py,29,context match; not necessarily a hydraulic constant,"get_device_resistance,"
+src/external_validation.py,80,runtime SI formula via src.physics,"return np.full(p[""n_draws""], float(get_device_resistance(proc)), dtype=float)"
+src/plot_gate3a_figures.py,23,context match; not necessarily a hydraulic constant,"from src.physics import DEFAULT_BETA_MED, DEFAULT_P_EV, DEFAULT_P_SUB, DEFAULT_Q_IN_0, DEFAULT_Q_U, get_device_resistance"
+src/plot_gate3a_figures.py,86,runtime SI formula via src.physics,"r_dev_r = mp_r[""r_flap_inf""] if proc == ""Trab"" else float(get_device_resistance(proc))"
+src/plot_gate3a_figures.py,112,runtime SI formula via src.physics,r_hp = float(get_device_resistance(proc))
+src/virtual_patient_calibrator_v2.py,46,context match; not necessarily a hydraulic constant,"get_device_resistance,"
+src/virtual_patient_calibrator_v2.py,69,context match; not necessarily a hydraulic constant,"return float(np.clip(math.sqrt(rem_var), 0.08, 0.75))"
+src/virtual_patient_calibrator_v2.py,126,runtime SI formula via src.physics,r_shunt = float(get_device_resistance(proc))
+src/virtual_patient_calibrator.py,33,context match; not necessarily a hydraulic constant,"get_device_resistance,"
+src/virtual_patient_calibrator.py,74,runtime SI formula via src.physics,r_shunt = float(get_device_resistance(proc))
+src/virtual_patient_calibrator.py,214,context match; not necessarily a hydraulic constant,"x0=np.array([0.75, 4.0, 4.0, 1.25]),"
+src/virtual_patient_calibrator.py,382,runtime SI formula via src.physics,r_hp = float(get_device_resistance(proc))
+src/physics.py,19,physical reference definition,AQUEOUS_VISCOSITY_37C_MPA_S: float = 0.75  # mPa*s at 37 deg C
+src/physics.py,43,context match; not necessarily a hydraulic constant,def hagen_poiseuille_resistance_si(
+src/physics.py,71,runtime SI formula via src.physics,def hagen_poiseuille_resistance_clinical(
+src/physics.py,80,context match; not necessarily a hydraulic constant,"r_si = hagen_poiseuille_resistance_si(diameter_m, length_m, viscosity_pa_s)"
+src/physics.py,92,runtime SI formula via src.physics,"def get_device_resistance(procedure: str, r_flap: Optional[float] = None) -> float:"
+src/physics.py,99,runtime SI formula via src.physics,"return hagen_poiseuille_resistance_clinical(spec.diameter_um, spec.length_mm)"
+src/fit_transient_mech.py,3,context match; not necessarily a hydraulic constant,"Preserves exact Hagen-Poiseuille shunt resistance (XEN45=5.5894, XEN63=1.4550, PreserFlo=1.3524)"
+src/fit_transient_mech.py,33,context match; not necessarily a hydraulic constant,"from src.physics import DEFAULT_BETA_MED, DEFAULT_P_EV, DEFAULT_P_SUB, DEFAULT_Q_IN_0, DEFAULT_Q_U, compute_baseline_rtm, get_device_resistance"
+src/fit_transient_mech.py,221,runtime SI formula via src.physics,r_shunt = float(get_device_resistance(proc))
+src/fit_transient_mech.py,310,runtime SI formula via src.physics,r_shunt = float(get_device_resistance(proc))
+src/revise_word_handoff.py,129,context match; not necessarily a hydraulic constant,"si.add_paragraph('Regularization terms were Gaussian penalties on σ_meas (center 1.25, scale 0.16), log σ_logQ (log 0.32, 0.45), log σ_logR0 (log 0.75, 0.55), log σ_logRmax (log 0.35, 0.55), log σ_logSuture (log 1.00, 0.50), and log σ_logLeak (log 0.95, 0.15). Mixture penalties used logit p_encap (−2.0, 1.2), β_encap,MMC (3.5, 2.5), and log M_encap (log 6.0, 0.55). Reported AIC-like values equal 2k − 2 log L evaluated at these penalized estimates; conventional maximum-likelihood AIC assumptions are not established.')"
+src/bayesian_fit.py,36,context match; not necessarily a hydraulic constant,"get_device_resistance,"
+src/bayesian_fit.py,78,runtime SI formula via src.physics,"""r_xen45"": float(get_device_resistance(""XEN45"")),"
+src/bayesian_fit.py,79,runtime SI formula via src.physics,"""r_preserflo"": float(get_device_resistance(""PreserFlo"")),"
+src/prepare_gate2b_inputs.py,28,context match; not necessarily a hydraulic constant,"get_device_resistance,"
+src/prepare_gate2b_inputs.py,245,runtime SI formula via src.physics,"""r_preserflo"": float(get_device_resistance(""PreserFlo"")),"
+src/prepare_gate2b_inputs.py,246,runtime SI formula via src.physics,"""r_xen45"": float(get_device_resistance(""XEN45"")),"
+src/prepare_gate2b_inputs.py,247,runtime SI formula via src.physics,"""r_xen63"": float(get_device_resistance(""XEN63"")),"
+src/build_gate2a_final_datasets.py,286,context match; not necessarily a hydraulic constant,"(""Year 1"", 365, 75, 13.60, 5.3, 0.75, 1.0),"
+src/extract_oa_seed_arms.py,104,context match; not necessarily a hydraulic constant,"{""time_day"": 365.0, ""n_at_timepoint"": 83, ""iop_mean"": 12.75, ""iop_sd"": round(convert_dispersion_to_sd(0.75, ""SE"", 83), 3), ""meds_mean"": 0.64, ""meds_sd"": round(convert_dispersion_to_sd(0.19, ""SE"", 83), 3), ""source_evidence_anchor"": ""PMC10734133 | Table 2 | 12 months""},"
+src/synthetic_generator.py,26,context match; not necessarily a hydraulic constant,"get_device_resistance,"
+src/synthetic_generator.py,39,runtime SI formula via src.physics,"""r_shunt_XEN45"": get_device_resistance(""XEN45""),"
+src/synthetic_generator.py,40,runtime SI formula via src.physics,"""r_shunt_PreserFlo"": get_device_resistance(""PreserFlo""),"
+src/synthetic_generator.py,84,context match; not necessarily a hydraulic constant,"""XEN45"": np.array([0.0, 0.0, 0.0, 0.08, 0.25, 0.48, 0.72, 0.95]),"
+src/synthetic_generator.py,129,runtime SI formula via src.physics,"r_dev = get_device_resistance(proc, r_flap=sp[""r_flap_trab""] if proc == ""Trab"" else None)"
+src/check_m1b_identifiability.py,37,context match; not necessarily a hydraulic constant,"get_device_resistance,"
+src/check_m1b_identifiability.py,104,runtime SI formula via src.physics,"r_dev = get_device_resistance(proc, r_flap=tr[""r_flap_trab""] if proc == ""Trab"" else None)"
+src/check_m1b_identifiability.py,154,runtime SI formula via src.physics,"get_device_resistance(""PreserFlo""),"
+src/check_m1b_identifiability.py,155,runtime SI formula via src.physics,"get_device_resistance(""XEN45""),"
+src/check_m1b_identifiability.py,156,runtime SI formula via src.physics,"get_device_resistance(""XEN63""),"
+src/plot_gate2b_figures.py,73,context match; not necessarily a hydraulic constant,"ax2.set_xlim(0, max(rmse) + 0.75)"
+src/word_validation_run.py,18,context match; not necessarily a hydraulic constant,"from src.physics import DEFAULT_P_EV,DEFAULT_Q_IN_0,DEFAULT_Q_U,get_device_resistance"
+src/word_validation_run.py,95,runtime SI formula via src.physics,"elif key=='static':rd=np.full(S,get_device_resistance(proc))"
+src/word_validation_run.py,98,runtime SI formula via src.physics,"rd=1/(1/get_device_resistance(proc)+gl*np.exp(-t/f('tau_leak',14.)))"
+src/build_bmmb_docx_package.py,743,context match; not necessarily a hydraulic constant,pr.paragraph_format.left_indent = Cm(0.75)
+src/build_bmmb_docx_package.py,744,context match; not necessarily a hydraulic constant,pr.paragraph_format.first_line_indent = Cm(-0.75)

@@ -1,0 +1,5 @@
+Boundary,Model,SD working log likelihood,AIC-like,"Coefficients, n",SD RMSE (mmHg),SD slope
+S0,V2a,-1175.314,2362.629,6,2.065,0.175
+S0,V2b,-1088.079,2194.158,9,1.993,0.220
+S1,V2a,-1167.387,2346.774,6,2.059,0.164
+S1,V2b,-1084.223,2186.446,9,1.986,0.208

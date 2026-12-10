@@ -1,0 +1,7 @@
+{
+  "status": "executed under frozen Monte Carlo refinement rule",
+  "posterior_draws": 800,
+  "eyes_per_draw": 500,
+  "key_cells": 12,
+  "original_128_anchor_cells_retained_separately": true
+}

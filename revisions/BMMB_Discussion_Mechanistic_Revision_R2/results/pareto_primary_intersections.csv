@@ -1,0 +1,5 @@
+seal,intersection_all_four_primary_settings,union,intersection_over_union
+ideal,16,17,0.9411764705882353
+posterior_pf,17,19,0.8947368421052632
+lower_bypass,17,18,0.9444444444444444
+higher_bypass,18,21,0.8571428571428571

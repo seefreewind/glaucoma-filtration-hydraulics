@@ -1,0 +1,20 @@
+{
+  "tests": [
+    {
+      "structure": "S0",
+      "n": 203,
+      "max_root_error": 2.708944180085382e-14,
+      "max_mass_balance_error": 2.220446049250313e-15
+    },
+    {
+      "structure": "S1",
+      "n": 203,
+      "max_root_error": 2.433608869978343e-13,
+      "max_mass_balance_error": 1.9984014443252818e-15
+    }
+  ],
+  "max_gradient_error": 2.0680074319656683e-10,
+  "at_kink": "continuous; slopes differ; no unique derivative claimed",
+  "negative_net_flow": "algebraic solver allows signed surgical inflow below p_sub, flagged as outside modeled postoperative production regime; formal simulations quantify historic floors separately",
+  "invalid_resistance_policy": "positive finite rt and rs required; audited synthetic domain; no pressure clipping"
+}

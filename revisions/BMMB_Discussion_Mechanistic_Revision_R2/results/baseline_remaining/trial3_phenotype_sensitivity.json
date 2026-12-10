@@ -1,0 +1,911 @@
+{
+  "phenotype_matrix": {
+    "Mod_Std": {
+      "label": "Moderate IOP (21 mmHg) / Standard Scar (1.0x)",
+      "base_iop": 21.0,
+      "scar_mult": 1.0,
+      "strategies": {
+        "XEN45_04": {
+          "label": "XEN 45 (0.4 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 24.431,
+            "cri5": 17.2,
+            "cri95": 33.61
+          },
+          "hyp_layerB_pct": {
+            "mean": 6.366,
+            "cri5": 3.59,
+            "cri95": 10.21
+          },
+          "wga18_2y_pct": {
+            "mean": 61.597,
+            "cri5": 54.4,
+            "cri95": 67.4
+          },
+          "wga14_2y_pct": {
+            "mean": 34.589,
+            "cri5": 26.8,
+            "cri95": 40.4
+          },
+          "iop_2y_mmhg": {
+            "mean": 13.329,
+            "cri5": 12.814,
+            "cri95": 13.952
+          },
+          "raw_neg_iop_pct": 0.002
+        },
+        "XEN63_04": {
+          "label": "XEN 63 (0.4 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 49.634,
+            "cri5": 42.99,
+            "cri95": 55.2
+          },
+          "hyp_layerB_pct": {
+            "mean": 18.938,
+            "cri5": 12.0,
+            "cri95": 24.0
+          },
+          "wga18_2y_pct": {
+            "mean": 62.097,
+            "cri5": 56.17,
+            "cri95": 67.6
+          },
+          "wga14_2y_pct": {
+            "mean": 45.553,
+            "cri5": 31.55,
+            "cri95": 54.0
+          },
+          "iop_2y_mmhg": {
+            "mean": 11.246,
+            "cri5": 9.602,
+            "cri95": 13.379
+          },
+          "raw_neg_iop_pct": 0.0043
+        },
+        "PreserFlo_02": {
+          "label": "PreserFlo (0.2 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 41.185,
+            "cri5": 34.38,
+            "cri95": 47.2
+          },
+          "hyp_layerB_pct": {
+            "mean": 11.795,
+            "cri5": 6.2,
+            "cri95": 17.2
+          },
+          "wga18_2y_pct": {
+            "mean": 53.624,
+            "cri5": 37.43,
+            "cri95": 64.21
+          },
+          "wga14_2y_pct": {
+            "mean": 29.247,
+            "cri5": 15.49,
+            "cri95": 40.85
+          },
+          "iop_2y_mmhg": {
+            "mean": 13.698,
+            "cri5": 12.441,
+            "cri95": 14.969
+          },
+          "raw_neg_iop_pct": 0.0013
+        },
+        "PreserFlo_04": {
+          "label": "PreserFlo (0.4 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 45.481,
+            "cri5": 39.4,
+            "cri95": 50.4
+          },
+          "hyp_layerB_pct": {
+            "mean": 15.11,
+            "cri5": 9.4,
+            "cri95": 20.02
+          },
+          "wga18_2y_pct": {
+            "mean": 64.341,
+            "cri5": 55.76,
+            "cri95": 71.21
+          },
+          "wga14_2y_pct": {
+            "mean": 42.945,
+            "cri5": 29.79,
+            "cri95": 52.23
+          },
+          "iop_2y_mmhg": {
+            "mean": 12.111,
+            "cri5": 11.02,
+            "cri95": 13.466
+          },
+          "raw_neg_iop_pct": 0.0018
+        },
+        "Trab_02": {
+          "label": "Trab (0.2 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 21.408,
+            "cri5": 13.99,
+            "cri95": 30.01
+          },
+          "hyp_layerB_pct": {
+            "mean": 5.256,
+            "cri5": 2.2,
+            "cri95": 9.02
+          },
+          "wga18_2y_pct": {
+            "mean": 70.449,
+            "cri5": 65.2,
+            "cri95": 74.81
+          },
+          "wga14_2y_pct": {
+            "mean": 52.342,
+            "cri5": 46.4,
+            "cri95": 58.2
+          },
+          "iop_2y_mmhg": {
+            "mean": 11.706,
+            "cri5": 10.769,
+            "cri95": 12.707
+          },
+          "raw_neg_iop_pct": 0.0006
+        },
+        "Trab_04": {
+          "label": "Trab (0.4 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 24.328,
+            "cri5": 16.37,
+            "cri95": 33.86
+          },
+          "hyp_layerB_pct": {
+            "mean": 6.218,
+            "cri5": 2.6,
+            "cri95": 11.02
+          },
+          "wga18_2y_pct": {
+            "mean": 69.8,
+            "cri5": 61.93,
+            "cri95": 76.01
+          },
+          "wga14_2y_pct": {
+            "mean": 56.073,
+            "cri5": 49.99,
+            "cri95": 60.61
+          },
+          "iop_2y_mmhg": {
+            "mean": 10.49,
+            "cri5": 9.527,
+            "cri95": 11.504
+          },
+          "raw_neg_iop_pct": 0.0012
+        },
+        "SmartShunt_04": {
+          "label": "Smart Shunt D21 (0.4 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 12.516,
+            "cri5": 6.39,
+            "cri95": 17.21
+          },
+          "hyp_layerB_pct": {
+            "mean": 0.14,
+            "cri5": 0.0,
+            "cri95": 0.4
+          },
+          "wga18_2y_pct": {
+            "mean": 75.31,
+            "cri5": 66.78,
+            "cri95": 80.21
+          },
+          "wga14_2y_pct": {
+            "mean": 53.601,
+            "cri5": 39.37,
+            "cri95": 62.4
+          },
+          "iop_2y_mmhg": {
+            "mean": 12.111,
+            "cri5": 11.02,
+            "cri95": 13.466
+          },
+          "raw_neg_iop_pct": 0.0
+        }
+      }
+    },
+    "Mod_HighScar": {
+      "label": "Moderate IOP (21 mmHg) / High-Risk Scar (1.5x)",
+      "base_iop": 21.0,
+      "scar_mult": 1.5,
+      "strategies": {
+        "XEN45_04": {
+          "label": "XEN 45 (0.4 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 23.959,
+            "cri5": 16.4,
+            "cri95": 32.81
+          },
+          "hyp_layerB_pct": {
+            "mean": 5.969,
+            "cri5": 3.19,
+            "cri95": 9.81
+          },
+          "wga18_2y_pct": {
+            "mean": 57.202,
+            "cri5": 47.39,
+            "cri95": 64.6
+          },
+          "wga14_2y_pct": {
+            "mean": 30.275,
+            "cri5": 21.38,
+            "cri95": 37.8
+          },
+          "iop_2y_mmhg": {
+            "mean": 13.7,
+            "cri5": 13.052,
+            "cri95": 14.437
+          },
+          "raw_neg_iop_pct": 0.0016
+        },
+        "XEN63_04": {
+          "label": "XEN 63 (0.4 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 47.675,
+            "cri5": 39.39,
+            "cri95": 53.8
+          },
+          "hyp_layerB_pct": {
+            "mean": 16.883,
+            "cri5": 9.2,
+            "cri95": 22.62
+          },
+          "wga18_2y_pct": {
+            "mean": 59.786,
+            "cri5": 43.59,
+            "cri95": 68.01
+          },
+          "wga14_2y_pct": {
+            "mean": 39.769,
+            "cri5": 18.97,
+            "cri95": 52.8
+          },
+          "iop_2y_mmhg": {
+            "mean": 12.169,
+            "cri5": 10.145,
+            "cri95": 14.613
+          },
+          "raw_neg_iop_pct": 0.0038
+        },
+        "PreserFlo_02": {
+          "label": "PreserFlo (0.2 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 37.838,
+            "cri5": 29.78,
+            "cri95": 44.42
+          },
+          "hyp_layerB_pct": {
+            "mean": 9.162,
+            "cri5": 4.19,
+            "cri95": 15.01
+          },
+          "wga18_2y_pct": {
+            "mean": 38.766,
+            "cri5": 18.69,
+            "cri95": 53.81
+          },
+          "wga14_2y_pct": {
+            "mean": 17.375,
+            "cri5": 6.38,
+            "cri95": 28.05
+          },
+          "iop_2y_mmhg": {
+            "mean": 14.911,
+            "cri5": 13.588,
+            "cri95": 16.159
+          },
+          "raw_neg_iop_pct": 0.0009
+        },
+        "PreserFlo_04": {
+          "label": "PreserFlo (0.4 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 42.736,
+            "cri5": 36.15,
+            "cri95": 48.21
+          },
+          "hyp_layerB_pct": {
+            "mean": 12.743,
+            "cri5": 7.19,
+            "cri95": 18.2
+          },
+          "wga18_2y_pct": {
+            "mean": 57.534,
+            "cri5": 41.33,
+            "cri95": 67.81
+          },
+          "wga14_2y_pct": {
+            "mean": 32.692,
+            "cri5": 17.8,
+            "cri95": 46.41
+          },
+          "iop_2y_mmhg": {
+            "mean": 13.243,
+            "cri5": 11.974,
+            "cri95": 14.745
+          },
+          "raw_neg_iop_pct": 0.0014
+        },
+        "Trab_02": {
+          "label": "Trab (0.2 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 19.093,
+            "cri5": 12.59,
+            "cri95": 27.2
+          },
+          "hyp_layerB_pct": {
+            "mean": 4.384,
+            "cri5": 1.8,
+            "cri95": 7.82
+          },
+          "wga18_2y_pct": {
+            "mean": 67.326,
+            "cri5": 59.56,
+            "cri95": 73.6
+          },
+          "wga14_2y_pct": {
+            "mean": 44.72,
+            "cri5": 33.19,
+            "cri95": 54.2
+          },
+          "iop_2y_mmhg": {
+            "mean": 12.718,
+            "cri5": 11.646,
+            "cri95": 13.847
+          },
+          "raw_neg_iop_pct": 0.0005
+        },
+        "Trab_04": {
+          "label": "Trab (0.4 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 22.355,
+            "cri5": 14.98,
+            "cri95": 31.42
+          },
+          "hyp_layerB_pct": {
+            "mean": 5.587,
+            "cri5": 2.4,
+            "cri95": 9.82
+          },
+          "wga18_2y_pct": {
+            "mean": 72.0,
+            "cri5": 65.58,
+            "cri95": 76.61
+          },
+          "wga14_2y_pct": {
+            "mean": 54.357,
+            "cri5": 46.76,
+            "cri95": 59.83
+          },
+          "iop_2y_mmhg": {
+            "mean": 11.301,
+            "cri5": 10.203,
+            "cri95": 12.482
+          },
+          "raw_neg_iop_pct": 0.0007
+        },
+        "SmartShunt_04": {
+          "label": "Smart Shunt D21 (0.4 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 9.06,
+            "cri5": 3.8,
+            "cri95": 13.81
+          },
+          "hyp_layerB_pct": {
+            "mean": 0.123,
+            "cri5": 0.0,
+            "cri95": 0.4
+          },
+          "wga18_2y_pct": {
+            "mean": 67.06,
+            "cri5": 46.79,
+            "cri95": 78.6
+          },
+          "wga14_2y_pct": {
+            "mean": 41.582,
+            "cri5": 23.4,
+            "cri95": 56.82
+          },
+          "iop_2y_mmhg": {
+            "mean": 13.243,
+            "cri5": 11.974,
+            "cri95": 14.745
+          },
+          "raw_neg_iop_pct": 0.0
+        }
+      }
+    },
+    "High_Std": {
+      "label": "High IOP (30 mmHg) / Standard Scar (1.0x)",
+      "base_iop": 30.0,
+      "scar_mult": 1.0,
+      "strategies": {
+        "XEN45_04": {
+          "label": "XEN 45 (0.4 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 27.431,
+            "cri5": 19.99,
+            "cri95": 36.6
+          },
+          "hyp_layerB_pct": {
+            "mean": 8.718,
+            "cri5": 5.0,
+            "cri95": 13.41
+          },
+          "wga18_2y_pct": {
+            "mean": 59.84,
+            "cri5": 52.8,
+            "cri95": 65.81
+          },
+          "wga14_2y_pct": {
+            "mean": 30.049,
+            "cri5": 22.99,
+            "cri95": 35.82
+          },
+          "iop_2y_mmhg": {
+            "mean": 14.889,
+            "cri5": 14.166,
+            "cri95": 15.807
+          },
+          "raw_neg_iop_pct": 0.0047
+        },
+        "XEN63_04": {
+          "label": "XEN 63 (0.4 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 52.973,
+            "cri5": 46.2,
+            "cri95": 58.01
+          },
+          "hyp_layerB_pct": {
+            "mean": 24.017,
+            "cri5": 16.59,
+            "cri95": 29.22
+          },
+          "wga18_2y_pct": {
+            "mean": 56.833,
+            "cri5": 50.57,
+            "cri95": 62.4
+          },
+          "wga14_2y_pct": {
+            "mean": 37.689,
+            "cri5": 23.38,
+            "cri95": 46.61
+          },
+          "iop_2y_mmhg": {
+            "mean": 12.038,
+            "cri5": 9.938,
+            "cri95": 14.923
+          },
+          "raw_neg_iop_pct": 0.0099
+        },
+        "PreserFlo_02": {
+          "label": "PreserFlo (0.2 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 45.009,
+            "cri5": 38.18,
+            "cri95": 50.4
+          },
+          "hyp_layerB_pct": {
+            "mean": 16.132,
+            "cri5": 9.79,
+            "cri95": 22.6
+          },
+          "wga18_2y_pct": {
+            "mean": 49.226,
+            "cri5": 37.99,
+            "cri95": 58.42
+          },
+          "wga14_2y_pct": {
+            "mean": 22.609,
+            "cri5": 13.12,
+            "cri95": 32.81
+          },
+          "iop_2y_mmhg": {
+            "mean": 15.569,
+            "cri5": 13.661,
+            "cri95": 17.69
+          },
+          "raw_neg_iop_pct": 0.0033
+        },
+        "PreserFlo_04": {
+          "label": "PreserFlo (0.4 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 49.068,
+            "cri5": 43.58,
+            "cri95": 53.8
+          },
+          "hyp_layerB_pct": {
+            "mean": 20.011,
+            "cri5": 13.97,
+            "cri95": 25.8
+          },
+          "wga18_2y_pct": {
+            "mean": 58.338,
+            "cri5": 49.38,
+            "cri95": 65.02
+          },
+          "wga14_2y_pct": {
+            "mean": 34.278,
+            "cri5": 22.18,
+            "cri95": 43.8
+          },
+          "iop_2y_mmhg": {
+            "mean": 13.177,
+            "cri5": 11.639,
+            "cri95": 15.115
+          },
+          "raw_neg_iop_pct": 0.0044
+        },
+        "Trab_02": {
+          "label": "Trab (0.2 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 24.181,
+            "cri5": 16.39,
+            "cri95": 33.41
+          },
+          "hyp_layerB_pct": {
+            "mean": 7.463,
+            "cri5": 3.79,
+            "cri95": 12.21
+          },
+          "wga18_2y_pct": {
+            "mean": 66.827,
+            "cri5": 61.79,
+            "cri95": 71.2
+          },
+          "wga14_2y_pct": {
+            "mean": 45.832,
+            "cri5": 39.2,
+            "cri95": 51.6
+          },
+          "iop_2y_mmhg": {
+            "mean": 12.71,
+            "cri5": 11.513,
+            "cri95": 14.056
+          },
+          "raw_neg_iop_pct": 0.0013
+        },
+        "Trab_04": {
+          "label": "Trab (0.4 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 27.124,
+            "cri5": 18.8,
+            "cri95": 37.04
+          },
+          "hyp_layerB_pct": {
+            "mean": 8.611,
+            "cri5": 4.2,
+            "cri95": 14.43
+          },
+          "wga18_2y_pct": {
+            "mean": 65.885,
+            "cri5": 57.75,
+            "cri95": 72.01
+          },
+          "wga14_2y_pct": {
+            "mean": 49.477,
+            "cri5": 43.79,
+            "cri95": 54.2
+          },
+          "iop_2y_mmhg": {
+            "mean": 11.044,
+            "cri5": 9.842,
+            "cri95": 12.346
+          },
+          "raw_neg_iop_pct": 0.0024
+        },
+        "SmartShunt_04": {
+          "label": "Smart Shunt D21 (0.4 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 15.59,
+            "cri5": 8.58,
+            "cri95": 21.02
+          },
+          "hyp_layerB_pct": {
+            "mean": 0.364,
+            "cri5": 0.0,
+            "cri95": 0.8
+          },
+          "wga18_2y_pct": {
+            "mean": 72.676,
+            "cri5": 65.39,
+            "cri95": 77.6
+          },
+          "wga14_2y_pct": {
+            "mean": 47.85,
+            "cri5": 35.58,
+            "cri95": 56.2
+          },
+          "iop_2y_mmhg": {
+            "mean": 13.177,
+            "cri5": 11.639,
+            "cri95": 15.115
+          },
+          "raw_neg_iop_pct": 0.0001
+        }
+      }
+    },
+    "High_HighScar": {
+      "label": "High IOP (30 mmHg) / High-Risk Scar (1.5x)",
+      "base_iop": 30.0,
+      "scar_mult": 1.5,
+      "strategies": {
+        "XEN45_04": {
+          "label": "XEN 45 (0.4 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 26.964,
+            "cri5": 19.0,
+            "cri95": 36.2
+          },
+          "hyp_layerB_pct": {
+            "mean": 8.22,
+            "cri5": 4.6,
+            "cri95": 13.2
+          },
+          "wga18_2y_pct": {
+            "mean": 56.753,
+            "cri5": 48.39,
+            "cri95": 63.8
+          },
+          "wga14_2y_pct": {
+            "mean": 26.814,
+            "cri5": 19.2,
+            "cri95": 33.4
+          },
+          "iop_2y_mmhg": {
+            "mean": 15.457,
+            "cri5": 14.505,
+            "cri95": 16.58
+          },
+          "raw_neg_iop_pct": 0.0042
+        },
+        "XEN63_04": {
+          "label": "XEN 63 (0.4 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 51.102,
+            "cri5": 43.8,
+            "cri95": 56.61
+          },
+          "hyp_layerB_pct": {
+            "mean": 21.849,
+            "cri5": 13.19,
+            "cri95": 27.6
+          },
+          "wga18_2y_pct": {
+            "mean": 54.409,
+            "cri5": 41.19,
+            "cri95": 62.21
+          },
+          "wga14_2y_pct": {
+            "mean": 31.889,
+            "cri5": 14.18,
+            "cri95": 45.01
+          },
+          "iop_2y_mmhg": {
+            "mean": 13.314,
+            "cri5": 10.582,
+            "cri95": 16.856
+          },
+          "raw_neg_iop_pct": 0.0084
+        },
+        "PreserFlo_02": {
+          "label": "PreserFlo (0.2 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 41.948,
+            "cri5": 34.19,
+            "cri95": 48.2
+          },
+          "hyp_layerB_pct": {
+            "mean": 13.022,
+            "cri5": 6.59,
+            "cri95": 20.2
+          },
+          "wga18_2y_pct": {
+            "mean": 39.508,
+            "cri5": 25.18,
+            "cri95": 51.62
+          },
+          "wga14_2y_pct": {
+            "mean": 14.025,
+            "cri5": 5.99,
+            "cri95": 22.01
+          },
+          "iop_2y_mmhg": {
+            "mean": 17.489,
+            "cri5": 15.379,
+            "cri95": 19.688
+          },
+          "raw_neg_iop_pct": 0.0027
+        },
+        "PreserFlo_04": {
+          "label": "PreserFlo (0.4 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 46.555,
+            "cri5": 40.79,
+            "cri95": 51.4
+          },
+          "hyp_layerB_pct": {
+            "mean": 17.32,
+            "cri5": 11.39,
+            "cri95": 23.41
+          },
+          "wga18_2y_pct": {
+            "mean": 52.394,
+            "cri5": 39.57,
+            "cri95": 61.8
+          },
+          "wga14_2y_pct": {
+            "mean": 25.229,
+            "cri5": 13.2,
+            "cri95": 36.62
+          },
+          "iop_2y_mmhg": {
+            "mean": 14.81,
+            "cri5": 12.968,
+            "cri95": 17.126
+          },
+          "raw_neg_iop_pct": 0.0036
+        },
+        "Trab_02": {
+          "label": "Trab (0.2 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 21.706,
+            "cri5": 14.99,
+            "cri95": 29.41
+          },
+          "hyp_layerB_pct": {
+            "mean": 6.454,
+            "cri5": 3.19,
+            "cri95": 10.61
+          },
+          "wga18_2y_pct": {
+            "mean": 64.365,
+            "cri5": 57.17,
+            "cri95": 70.41
+          },
+          "wga14_2y_pct": {
+            "mean": 38.559,
+            "cri5": 27.8,
+            "cri95": 47.82
+          },
+          "iop_2y_mmhg": {
+            "mean": 14.121,
+            "cri5": 12.603,
+            "cri95": 15.737
+          },
+          "raw_neg_iop_pct": 0.0006
+        },
+        "Trab_04": {
+          "label": "Trab (0.4 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 25.11,
+            "cri5": 17.59,
+            "cri95": 35.01
+          },
+          "hyp_layerB_pct": {
+            "mean": 7.842,
+            "cri5": 4.0,
+            "cri95": 13.01
+          },
+          "wga18_2y_pct": {
+            "mean": 68.194,
+            "cri5": 61.79,
+            "cri95": 72.8
+          },
+          "wga14_2y_pct": {
+            "mean": 47.639,
+            "cri5": 40.37,
+            "cri95": 53.4
+          },
+          "iop_2y_mmhg": {
+            "mean": 12.093,
+            "cri5": 10.665,
+            "cri95": 13.768
+          },
+          "raw_neg_iop_pct": 0.0018
+        },
+        "SmartShunt_04": {
+          "label": "Smart Shunt D21 (0.4 MMC)",
+          "hyp_layerA_pct": {
+            "mean": 11.475,
+            "cri5": 5.19,
+            "cri95": 17.21
+          },
+          "hyp_layerB_pct": {
+            "mean": 0.317,
+            "cri5": 0.0,
+            "cri95": 0.8
+          },
+          "wga18_2y_pct": {
+            "mean": 66.619,
+            "cri5": 52.57,
+            "cri95": 75.4
+          },
+          "wga14_2y_pct": {
+            "mean": 37.659,
+            "cri5": 22.77,
+            "cri95": 51.02
+          },
+          "iop_2y_mmhg": {
+            "mean": 14.81,
+            "cri5": 12.968,
+            "cri95": 17.126
+          },
+          "raw_neg_iop_pct": 0.0001
+        }
+      }
+    }
+  },
+  "variance_structural_sensitivity": {
+    "arm_order": [
+      "Arm1_XEN45",
+      "Arm2_XEN63",
+      "Arm3_PreserFlo70",
+      "Arm4_Trab",
+      "Arm5_SmartShunt_D21_Ideal"
+    ],
+    "v2a_wga18_2y_mmc04": [
+      58.276,
+      53.178,
+      55.51,
+      62.509,
+      69.53
+    ],
+    "v2b_wga18_2y_mmc04": [
+      63.861,
+      60.611,
+      62.85,
+      68.561,
+      75.748
+    ],
+    "rank_spearman_wga18": 1.0,
+    "v2a_wga14_2y_mmc04": [
+      32.05,
+      36.121,
+      34.438,
+      47.632,
+      47.686
+    ],
+    "v2b_wga14_2y_mmc04": [
+      33.335,
+      41.897,
+      39.219,
+      52.93,
+      51.505
+    ],
+    "rank_spearman_wga14": 0.9,
+    "smart_vs_xen45_wga18_rd_v2a": {
+      "rd_mean_pct": 11.25,
+      "cri5_pct": 4.56,
+      "cri95_pct": 17.42,
+      "prob_gt_0": 0.99,
+      "nnt_or_nnh": 8.9
+    },
+    "smart_vs_xen45_wga18_rd_v2b": {
+      "rd_mean_pct": 11.89,
+      "cri5_pct": 5.18,
+      "cri95_pct": 18.61,
+      "prob_gt_0": 0.985,
+      "nnt_or_nnh": 8.4
+    },
+    "smart_vs_pf70_hypA_rd_v2a": {
+      "rd_mean_pct": -33.73,
+      "cri5_pct": -39.45,
+      "cri95_pct": -28.59,
+      "prob_gt_0": 0.0,
+      "nnt_or_nnh": 3.0
+    },
+    "smart_vs_pf70_hypA_rd_v2b": {
+      "rd_mean_pct": -33.24,
+      "cri5_pct": -39.2,
+      "cri95_pct": -27.99,
+      "prob_gt_0": 0.0,
+      "nnt_or_nnh": 3.0
+    }
+  }
+}

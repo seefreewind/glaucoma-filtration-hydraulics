@@ -1,0 +1,14 @@
+field,unit,definition,implemented_rule_and_limit
+iop_mean,mmHg,Location supplied to calibration,Direct mean when reported; Al Habash median retained as approximate mean; Katakami estimated marginal mean (EMM). Not uniformly raw arithmetic means.
+iop_sd,mmHg,Working dispersion,"Direct SD, or SE*sqrt(n), CI half-width*sqrt(n)/1.959964, or IQR/1.3489795. Exact historic rounded inputs retained."
+n_at_timepoint,eyes,Likelihood denominator,"See visit-level audit; observed counts, ITT/analysis counts and reused group counts must be distinguished."
+IQR conversion,mmHg,Normal-approximation dispersion,"Actual implementation uses constant 1.3489795, not a finite-n Wan correction; Al Habash raw median/Q1/Q3/n are in MEDIAN_IQR_INPUTS.csv. Beckers vector box widths in outputs/gate2a_vector_plot_extractions.json."
+CI95 conversion,mmHg,Approximate sampling uncertainty,"Half-width=(upper-lower)/2; SD=half-width*sqrt(n)/1.959964, with source-specific rounding. EMM/MI-derived uncertainty does not establish biological inter-eye dispersion."
+Vector_PDF_Plot,page coordinates,Source figure digitization,"Original vector coordinates, axis ticks, source n and error-bar widths retained in vector extraction JSON. Printed/text means override when documented. No new digitization in closure."
+meds_mean,classes/count,Recorded current medication,"30 postoperative values absent. Day1 zero anchor, linear interpolation to/between observations, last observation carried forward; entirely missing arms use zero. Baseline never substituted for missing postoperative treatment."
+baseline_meds_at_iop_measurement,classes/count,Medication at actual baseline tonometry,Distinguished from pre-washout treatment. Retained 17 arms are recorded No washout; no invented washed-out measurements.
+baseline_meds_mean,classes/count,Source baseline medication,"Al Habash baseline3.5 is weighted mid-bin approximation from categorical table, not a measured arithmetic mean."
+MMC,mg/mL,Concentration and route,Percent to mg/mL e.g.0.04%=0.4; Papazoglou PF0.3–0.4 recorded midpoint0.35; Ghanbarnia weighted concentrations0.249/0.264 and mixed procedures retained.
+time_day,days,Follow-up mapping,Repeated visits remain nested by study/arm. Actual retained days include28 and548; no forced remapping to30 or540. Baseline0 is not a postoperative likelihood term.
+analysis eye total,eyes,"1,648 in17 arms","Sum of one reported analysis-cohort baseline count per arm, not total repeated observations or necessarily unique participants/randomized enrolment."
+cohort overlap,not applicable,Known linked reports,INN-005 one cohort; GPS subgroup superseded; same-parent Month60 excluded from independent validation. No patient-level linkage across all nine sources.

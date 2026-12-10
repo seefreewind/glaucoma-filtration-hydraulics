@@ -1,0 +1,17 @@
+boundary,variance,seal,five_objective,without_high
+S0,V2a_UnimodalLogNormal,higher_bypass,20,1
+S0,V2a_UnimodalLogNormal,ideal,16,2
+S0,V2a_UnimodalLogNormal,lower_bypass,18,1
+S0,V2a_UnimodalLogNormal,posterior_pf,19,1
+S0,V2b_EncapsulationMixture,higher_bypass,20,1
+S0,V2b_EncapsulationMixture,ideal,16,2
+S0,V2b_EncapsulationMixture,lower_bypass,17,1
+S0,V2b_EncapsulationMixture,posterior_pf,18,1
+S1,V2a_UnimodalLogNormal,higher_bypass,21,1
+S1,V2a_UnimodalLogNormal,ideal,17,1
+S1,V2a_UnimodalLogNormal,lower_bypass,17,1
+S1,V2a_UnimodalLogNormal,posterior_pf,18,1
+S1,V2b_EncapsulationMixture,higher_bypass,18,1
+S1,V2b_EncapsulationMixture,ideal,17,1
+S1,V2b_EncapsulationMixture,lower_bypass,17,1
+S1,V2b_EncapsulationMixture,posterior_pf,17,1

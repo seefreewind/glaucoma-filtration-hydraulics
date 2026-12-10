@@ -1,0 +1,7 @@
+Study,Source statistic / relationship,Qualification
+INN-005,Baker 2021 / Panarelli 2024,Same parent trial; merged arms. Source analysis counts include multiple imputation; Month 60 is same-parent extrapolation.
+AlHabash,Median / interquartile range,Median retained as approximate mean; SD = IQR/1.3489795.
+Katakami,Estimated marginal mean / CI,Model-based CI-derived SD proxy; not a direct raw inter-eye SD.
+Gubser,Mean / SE,Baseline group counts reused at visits without reported n.
+Maheshwari,Mean / SD,Analysed eye counts reused; bilateral eyes without individual correlation adjustment.
+Beckers; Ghanbarnia; Papazoglou; Sheybani,Reported summaries / figure extraction,Visit/source-specific rules and complete source anchors are retained in the 17-arm provenance and 117-record sample-size audit.

@@ -1,0 +1,4 @@
+{
+  "status": "completed",
+  "note": "Hybrid LOO and saved LOSO arithmetic reproduced; canonical Trial2 routine and Trial3 rerun; patched dense 36 endpoint statistics independently reproduced; Trial1 full replay and all dense restricted subsets not rerun"
+}

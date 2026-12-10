@@ -1,0 +1,14 @@
+Parameter,Value and unit,Source classification,Evidence / sensitivity
+Reference aqueous production,2.5 μL/min,Historical implementation choice,No independent measurement source tied to this exact fixed value in retained provenance; No dedicated sensitivity; between-eye lognormal variation is a different operation
+Uveoscleral outflow,0.5 μL/min,Historical implementation choice,Fixed reference assumption; not measured in these cohorts; No dedicated sensitivity
+Medication log-inflow coefficient,0.14 per medication count,Historical implementation choice,"Common empirical mapping across drug classes; no exact independent physiological calibration recovered; Historical medication-trajectory alternatives, not a beta-specific sensitivity"
+Episcleral venous reference pressure,9 mmHg,Historical implementation choice,"Reference pressure, not patient-specific EVP; S0/S1 boundary alternatives do not estimate it; Native-outflow boundary sensitivity; no continuous EVP sweep"
+Subconjunctival reference pressure,2 mmHg,Engineering assumption,"Receiving-reservoir reference, not an observed bleb pressure in each eye; No dedicated sensitivity"
+Dynamic viscosity,0.75 mPa·s,Published modeling precedent,Retained code provenance refers to Agujetas et al. 2021; not a new measured universal value at37°C; 0.72 sensitivity; separately published aqueous reference0.7185 at36°C in Ibarz Barberá et al. 2021
+Nominal XEN45 lumen diameter,45 μm,Engineering assumption,Published nominal device geometry (Sheybani et al. 2015); ideal circular-lumen model; 35–90 μm geometric sensitivity; not random manufacturing tolerance
+Nominal XEN63 lumen diameter,63 μm,Engineering assumption,"Published nominal device geometry (Ghanbarnia et al. 2026); not patient measurement; 35–90 μm continuous geometry, actual XEN63 offset separately tabulated"
+Nominal PreserFlo lumen diameter,70 μm,Engineering assumption,Published nominal device geometry (Ibarz Barberá et al. 2021); 35–90 μm geometric sensitivity
+Nominal XEN45/XEN63 lumen length,6 mm,Engineering assumption,Published nominal device geometry; circular fully developed laminar flow assumed; Fixed length in reported diameter analysis
+Nominal PreserFlo lumen length,8.5 mm,Engineering assumption,Published nominal device geometry (Ibarz Barberá et al. 2021); Fixed length
+Synthetic virtual baseline net-flow floor,0.15 μL/min,Historical implementation choice,src/insilico_engine.py and staged_engine.cohort; not applied in clinical baseline resistance inversion; Not removed by postoperative signed-flow sensitivity
+Virtual postoperative net-flow floor,0.05 μL/min,Historical implementation choice,recalibrate_variance._eval_pack_crn and staged_engine.pressure; no pressure clipping; Signed postoperative net-flow stress scenario retained

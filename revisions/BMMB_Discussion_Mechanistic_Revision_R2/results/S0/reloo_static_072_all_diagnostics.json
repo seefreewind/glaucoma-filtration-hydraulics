@@ -1,0 +1,17 @@
+{
+  "boundary": "S0",
+  "fit": "reloo_static_072",
+  "chains": 4,
+  "draws_per_chain": 4000,
+  "max_rhat": 1.0033574505097644,
+  "min_bulk": 1759.0509414074982,
+  "min_tail": 815.3379912380586,
+  "divergences": 0,
+  "depth_hits": 0,
+  "min_bfmi": 0.7596196036517556,
+  "finite": true,
+  "worst_rhat": "delta_r_ref",
+  "worst_bulk": "tau_arm_k",
+  "worst_tail": "k_arm[11]",
+  "pass": true
+}
