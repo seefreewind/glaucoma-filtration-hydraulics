@@ -1,5 +1,7 @@
 # Time-dependent hydraulic resistance and geometric sensitivity in glaucoma filtration surgery
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25050523.svg)](https://doi.org/10.5281/zenodo.25050523)
+
 Research code, extracted aggregate clinical data and saved results accompanying the manuscript by Sisi Xu, Yu Zhang, Tiantian Zeng, Jiechen Liu and Ling Qiu.
 
 ## Contents
@@ -37,4 +39,4 @@ Mean-pressure prediction and geometric sensitivity are the principal findings. I
 
 Original analysis/plotting code (`*.py`) is licensed under MIT (`LICENSE`). Author-created aggregate data compilations, saved result tables and documentation are licensed under CC BY 4.0 (`LICENSE-DATA`), to the extent of the authors' rights. Citations and extraction anchors identify the original published sources; this licence does not relicense source articles or third-party copyright. See `LICENSING.md` and `CITATION.cff`.
 
-Repository: https://github.com/seefreewind/glaucoma-filtration-hydraulics. Version 1.0.0 is intended for archival synchronization to Zenodo. Use the versioned Zenodo record once available; no manuscript acceptance or journal publication is implied.
+Repository: https://github.com/seefreewind/glaucoma-filtration-hydraulics. Version 1.0.0 (GitHub release tag `1`) is archived on Zenodo: https://doi.org/10.5281/zenodo.25050523. The all-versions DOI is https://doi.org/10.5281/zenodo.25050522. The archived scientific snapshot is commit `ea335fed2d896ac7b3859ebf39f03fe43ba40e0e`; the subsequent repository update adds citation links only. No manuscript acceptance or journal publication is implied.
