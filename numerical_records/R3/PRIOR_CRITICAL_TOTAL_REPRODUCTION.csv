@@ -1,0 +1,4 @@
+quantity,recomputed,saved,absolute_difference,passed
+old_candidate_delta_ELPD,33.06011704680236,33.06011704680236,0.0,True
+old_study_SE,15.104101198919938,15.104101198919938,0.0,True
+old_total_numerical_MCSE,0.776562415635637,0.776562415635637,0.0,True

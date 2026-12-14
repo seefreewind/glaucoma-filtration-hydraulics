@@ -1,0 +1,9 @@
+branch,boundary,comparison,numerical_MCSE,numerical_vs_study_ratio,qualified
+M2,S0,transient_minus_static,0.6591163482312367,0.04913228699284017,True
+M2,S0,transient_minus_ablation,0.6819193295063026,0.04848177892735411,True
+M2,S1,transient_minus_static,0.5406251035513819,0.03856149618411695,True
+M2,S1,transient_minus_ablation,0.776562415635637,0.051414010367672014,False
+M3_NO_MMC,S0,transient_minus_static,0.4345616678327727,0.03247557118193963,True
+M3_NO_MMC,S0,transient_minus_ablation,0.46561539034294963,0.03638192483808427,True
+M3_NO_MMC,S1,transient_minus_static,0.5116658511381635,0.03814425814620038,True
+M3_NO_MMC,S1,transient_minus_ablation,0.5882024072947277,0.04807993332442655,True

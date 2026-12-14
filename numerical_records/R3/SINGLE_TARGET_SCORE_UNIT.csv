@@ -1,0 +1,2 @@
+unit_id,branch,boundary,study,model,original_score,MCSE,seed_range,chain_range_max,original_minus_audit,qualified,existing_endpoint_posterior,full_endpoint_posterior
+C1,M2,S1,INN005_BAKER2021_PANARELLI2024,ablation,-41.27083073082669,0.20908531274159792,0.1499987054987315,0.7594618849033878,-0.31312606579627555,True,/Volumes/硬盘2/青光眼滤过模型评估/revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/ablation_INN005_BAKER2021_PANARELLI2024.nc,/Volumes/硬盘2/青光眼滤过模型评估/revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/ablation_FULL.nc

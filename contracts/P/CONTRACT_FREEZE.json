@@ -1,0 +1,8 @@
+{
+  "file": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/Reports/MMC_REMEDIATION_ANALYSIS_CONTRACT.md",
+  "sha256": "b5da363b65cacdc5d7d19d066ae13faaece2caff767f856d1234227701e72012",
+  "before_new_fits": true,
+  "primary": "M2",
+  "secondary": "M3_NO_MMC",
+  "planned_accepted_fits": 114
+}

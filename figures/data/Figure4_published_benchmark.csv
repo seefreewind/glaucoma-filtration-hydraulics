@@ -1,0 +1,6 @@
+configuration,median,minimum,maximum,viscosity_mPa_s,source
+Bare lumen,1.59,1.52,1.62,0.7185,"Lupardi et al. 2025b, Table 3"
+10-0 nylon,6.35,3.88,7.42,0.7185,"Lupardi et al. 2025b, Table 3"
+9-0 nylon,10.99,7.34,22.75,0.7185,"Lupardi et al. 2025b, Table 3"
+10-0 polypropylene,11.79,7.08,13.71,0.7185,"Lupardi et al. 2025b, Table 3"
+9-0 polypropylene,37.55,36.52,38.41,0.7185,"Lupardi et al. 2025b, Table 3"

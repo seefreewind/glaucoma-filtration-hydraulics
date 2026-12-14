@@ -1,0 +1,17 @@
+{
+  "start": {
+    "files": 8606,
+    "mismatches": [],
+    "missing": [],
+    "passed": true
+  },
+  "end": {
+    "files": 8606,
+    "mismatches": [],
+    "missing": [],
+    "passed": true
+  },
+  "raw_clinical_master_unchanged": true,
+  "prefit_freeze_unchanged": true,
+  "source_freeze_unchanged": true
+}

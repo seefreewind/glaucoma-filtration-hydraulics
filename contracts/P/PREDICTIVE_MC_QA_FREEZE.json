@@ -1,0 +1,7 @@
+{
+  "file": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/Reports/PREDICTIVE_MC_QA_PLAN.md",
+  "sha256": "342e9bc1d7e7435bd6409404ce9e171a03a469668d0ec505a9d763e54bd1f001",
+  "plan_mtime_UTC": "2026-12-11T02:21:40.310000+00:00",
+  "before_any_LOSO_prediction_result": true,
+  "first_prediction_mtime_UTC": "NONE_AT_CHECK"
+}

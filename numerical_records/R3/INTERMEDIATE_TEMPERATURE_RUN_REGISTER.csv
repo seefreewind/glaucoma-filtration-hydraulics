@@ -1,0 +1,4 @@
+target_id,unit_id,branch,boundary,study,model,temperature,seed,timeout_seconds,status,reason,sampling_calls,saved_posterior,start_utc,end_utc
+C1_lambda_0.25,C1,M2,S1,INN005_BAKER2021_PANARELLI2024,ablation,0.25,6263152,1800,NOT_EXECUTED,Endpoint bridge qualified,0,False,,
+C1_lambda_0.5,C1,M2,S1,INN005_BAKER2021_PANARELLI2024,ablation,0.5,6373050,1800,NOT_EXECUTED,Endpoint bridge qualified,0,False,,
+C1_lambda_0.75,C1,M2,S1,INN005_BAKER2021_PANARELLI2024,ablation,0.75,6176453,1800,NOT_EXECUTED,Endpoint bridge qualified,0,False,,

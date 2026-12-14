@@ -1,0 +1,3 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Original project aggregate derived data and documentation are licensed under CC BY 4.0. You may share and adapt with attribution to Sisi Xu, Yu Zhang, Tiantian Zeng, Jiechen Liu and Ling Qiu, a license link and an indication of changes. No additional restrictions. Third-party sources retain their own rights. Full legal terms: https://creativecommons.org/licenses/by/4.0/legalcode

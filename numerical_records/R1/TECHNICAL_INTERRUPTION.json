@@ -1,0 +1,16 @@
+{
+  "interrupted_target": [
+    "M2",
+    "S0",
+    "transient",
+    0.25
+  ],
+  "old_worker_pid": 18782,
+  "observed": "worker exited during execution handoff before any posterior or diagnostic asset was written; log was empty",
+  "restart": "same immutable worker, same target/seed/warmup/draw budget and numerical gates; no result was available for selection",
+  "accepted_posteriors_from_interrupted_attempt": 0,
+  "additional_technical_sampler_invocations": 1,
+  "sampled_draw_count_before_interruption": "UNKNOWN_NOT_SAVED",
+  "budget_interpretation": "36 unique temperature targets maximum; count technical interrupted invocation separately; no numerical-diagnostic retry or new target",
+  "unix": 1797077095.20492
+}

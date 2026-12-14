@@ -1,0 +1,11 @@
+unit_id,endpoint,path,chains,draws,max_rhat,min_bulk,min_tail,min_bfmi,divergences,depth_hits
+U1,training,/Volumes/硬盘2/青光眼滤过模型评估/revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/ablation_INN005_BAKER2021_PANARELLI2024.nc,4,2000,1.0057454416635574,1297.841463872228,545.7501116568303,0.6335335432695164,0,0
+U1,full,/Volumes/硬盘2/青光眼滤过模型评估/revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/ablation_FULL.nc,4,4000,1.0055262878289508,424.56222542916294,3317.5060427012163,0.5720005981305175,0,0
+U2,training,/Volumes/硬盘2/青光眼滤过模型评估/revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/ablation_KATAKAMI_2026_42217148.nc,4,2000,1.003117875642597,1403.4648248798346,741.5091431346191,0.7244142970188807,0,0
+U2,full,/Volumes/硬盘2/青光眼滤过模型评估/revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/ablation_FULL.nc,4,4000,1.0055262878289508,424.56222542916294,3317.5060427012163,0.5720005981305175,0,0
+U3,training,/Volumes/硬盘2/青光眼滤过模型评估/revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/transient_INN005_BAKER2021_PANARELLI2024.nc,4,4000,1.0017537733101238,3454.3612697255285,2693.7550502455674,0.6821750522320646,0,0
+U3,full,/Volumes/硬盘2/青光眼滤过模型评估/revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/transient_FULL.nc,4,2000,1.0023871052999689,1000.7303932763317,1484.0389733748991,0.6515209253748065,0,0
+U4,training,/Volumes/硬盘2/青光眼滤过模型评估/revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/ablation_KATAKAMI_2026_42217148.nc,4,2000,1.0055418173645578,1337.992125494823,992.9188952647493,0.7523683692983016,0,0
+U4,full,/Volumes/硬盘2/青光眼滤过模型评估/revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/ablation_FULL.nc,4,4000,1.0042510721944273,491.387891471835,3408.830640911987,0.5864099217381664,0,0
+U5,training,/Volumes/硬盘2/青光眼滤过模型评估/revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/transient_INN005_BAKER2021_PANARELLI2024.nc,4,2000,1.0030412831320235,1425.9357405977264,1688.9141376195105,0.6388872169522004,0,0
+U5,full,/Volumes/硬盘2/青光眼滤过模型评估/revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/transient_FULL.nc,4,2000,1.003266180959326,997.549970917091,2011.3620124510705,0.6632042852423701,0,0

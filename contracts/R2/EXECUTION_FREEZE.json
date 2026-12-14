@@ -1,0 +1,14 @@
+{
+  "code/setup.py": "4befc2910fd3c11e77b6b41007f3c89b25f81f9f6f4849fa4977e4a2c654e258",
+  "code/bridge.py": "69e70cd3917e1656854366487998129e9a34014e3a0d5d460be478d48e8623c3",
+  "code/tests.py": "e036ead1b03844c9b24f4f32e0f89a5bb0063fec9ed3f0c7e89a4a15afcee38c",
+  "code/tests_tempered.py": "a9065c00fcd85c1c2d48b7156ab28cf7d01abbd7dc74187fe2d715c9039f6b9e",
+  "code/seal.py": "0281fada74f68a29fd8eb80cc6cb2f266d50ddb55dd5ac7e9e8c1526f1a9afcb",
+  "code/history.py": "b20c98c48a61e7c6d323beee259454b18d66ac0028b6c87d8fb9e64fe1af54d0",
+  "code/zero.py": "5b230d085b34b9eeefa05ed85335709bb677b76a5618072d0548b9bd590f95eb",
+  "code/tempered_fit.py": "f64a55e4a58b09431a4ffc3d3caf0c8e2b6d07ae2f249fbbab6af9b4fd5952ef",
+  "code/segmented.py": "56e7595b5bb96bdf9156a6abb54945b481b35e28badf552de00e6f5912f26ae2",
+  "code/temperature_queue.py": "8214cdbd3253ef4e3d23671be1cb92a5f77e72027a720a3bff32642bd824492f",
+  "Reports/NUMERICAL_EXECUTION_CONTRACT.md": "f96c832bf2579682603595026cb37aba1003d4b66e3840c131d573c9324bc707",
+  "Reports/FIVE_REMAINING_SCORE_UNITS.csv": "56eb9606310c49aaf720dc03e0755accdc630f673167500acc98d5e3d2c5c278"
+}

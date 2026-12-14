@@ -1,0 +1,2 @@
+unit_id,held_study,held_arms,augmentation_dimensions,postoperative_rows,max_mu_error,max_loglik_error,preprocessing_equal
+C1,INN005_BAKER2021_PANARELLI2024,2,5,16,1.0658141036401503e-14,4.263256414560601e-14,True

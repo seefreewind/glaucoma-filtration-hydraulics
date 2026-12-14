@@ -1,0 +1,8 @@
+{
+  "prefit_contract_changed": false,
+  "frozen_source_CSV_changed": false,
+  "fit_input_changed": false,
+  "source_issue": "Conditional physical mapping of registered marginal quantities inconsistent; unresolved exposure definition",
+  "core_IOP_issue_identified": false,
+  "audit_sha256": "0018dffe21fd07cc591dfeaa5923573be953a6105248055dd4d87802bbc48023"
+}

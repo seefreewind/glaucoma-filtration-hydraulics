@@ -1,0 +1,3 @@
+unit_id,endpoint,path,chains,draws,max_rhat,min_bulk,min_tail,min_bfmi,divergences,depth_hits
+C1,training,/Volumes/硬盘2/青光眼滤过模型评估/revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/ablation_INN005_BAKER2021_PANARELLI2024.nc,4,2000,1.0026402223715634,1658.3351724432996,982.7189051057334,0.5920282940959348,0,0
+C1,full,/Volumes/硬盘2/青光眼滤过模型评估/revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/ablation_FULL.nc,4,4000,1.0042510721944273,491.387891471835,3408.830640911987,0.5864099217381664,0,0

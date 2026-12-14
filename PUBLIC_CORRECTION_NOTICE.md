@@ -1,0 +1,9 @@
+# Public correction notice — v2.0.0, 14 December2026
+
+The historical v1.0.0 analysis treated GPS40μg total MMC dose as a uniform concentration and used exposure regressions that were not supported by harmonized source definitions. Total dose does not establish concentration; marginal exposure categories do not recover patient-level joint allocation. Other studies also used ranges or mixed administration routes.
+
+The current M2 analysis removes concentration and route regression terms and was refitted across nine studies. The separately refitted M3 sensitivity analysis excludes GPS and removes the same terms. The release supplies114 accepted fit records,159 original attempts including45 diagnostic failures,102 final qualified study-joint predictive scores and36 intermediate-temperature records. Twelve segmented bridges and six endpoint estimates replace specified historical numerical estimates; retained direct scores have their explicitly defined numerical error proxy. The frozen results were not recomputed during publication preparation.
+
+Original patient/eye discrepancies and exposure qualifications are disclosed in source_reconciliation/SOURCE_RECONCILIATION.md. Ghanbarnia route margins derive from surgical protocols and approach counts, not separately observed patient-level route records. Maheshwari abstract/Results randomized totals and eye-eligibility/table differences are not silently resolved. GPS six sponges are explicitly supported by the full2023 article. Unknown exposures are not recoded as zero.
+
+Historical GitHub tag1 and DOI10.5281/zenodo.25050523 are preserved unchanged. That DOI is historicalv1.0.0, notv2.0.0. Old exposure-regression, individual-risk, Month-60 and design-scan outputs are superseded for the current manuscript and remain traceable in history. Publication of this code/data release does not publish the manuscript or imply journal submission. No full raw-chain public archive is claimed.

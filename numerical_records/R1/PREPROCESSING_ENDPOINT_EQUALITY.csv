@@ -1,0 +1,7 @@
+branch,field,common_rows,maximum_absolute_difference
+M2,iop_mean,84,0.0
+M2,iop_se,84,0.0
+M2,meds_imputed,84,0.0
+M3_NO_MMC,iop_mean,74,0.0
+M3_NO_MMC,iop_se,74,0.0
+M3_NO_MMC,meds_imputed,74,0.0

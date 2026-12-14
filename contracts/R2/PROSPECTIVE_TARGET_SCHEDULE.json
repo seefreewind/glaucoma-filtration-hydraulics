@@ -1,0 +1,107 @@
+[
+  {
+    "target_id": "U1_lambda_0.25",
+    "unit_id": "U1",
+    "lambda": 0.25,
+    "seed": 6807839,
+    "timeout_seconds": 1800
+  },
+  {
+    "target_id": "U1_lambda_0.5",
+    "unit_id": "U1",
+    "lambda": 0.5,
+    "seed": 6933948,
+    "timeout_seconds": 1800
+  },
+  {
+    "target_id": "U1_lambda_0.75",
+    "unit_id": "U1",
+    "lambda": 0.75,
+    "seed": 6483318,
+    "timeout_seconds": 1800
+  },
+  {
+    "target_id": "U2_lambda_0.25",
+    "unit_id": "U2",
+    "lambda": 0.25,
+    "seed": 6662025,
+    "timeout_seconds": 1800
+  },
+  {
+    "target_id": "U2_lambda_0.5",
+    "unit_id": "U2",
+    "lambda": 0.5,
+    "seed": 6941085,
+    "timeout_seconds": 1800
+  },
+  {
+    "target_id": "U2_lambda_0.75",
+    "unit_id": "U2",
+    "lambda": 0.75,
+    "seed": 6840422,
+    "timeout_seconds": 1800
+  },
+  {
+    "target_id": "U3_lambda_0.25",
+    "unit_id": "U3",
+    "lambda": 0.25,
+    "seed": 6215558,
+    "timeout_seconds": 1800
+  },
+  {
+    "target_id": "U3_lambda_0.5",
+    "unit_id": "U3",
+    "lambda": 0.5,
+    "seed": 6128914,
+    "timeout_seconds": 1800
+  },
+  {
+    "target_id": "U3_lambda_0.75",
+    "unit_id": "U3",
+    "lambda": 0.75,
+    "seed": 6322203,
+    "timeout_seconds": 1800
+  },
+  {
+    "target_id": "U4_lambda_0.25",
+    "unit_id": "U4",
+    "lambda": 0.25,
+    "seed": 6838409,
+    "timeout_seconds": 1800
+  },
+  {
+    "target_id": "U4_lambda_0.5",
+    "unit_id": "U4",
+    "lambda": 0.5,
+    "seed": 6150466,
+    "timeout_seconds": 1800
+  },
+  {
+    "target_id": "U4_lambda_0.75",
+    "unit_id": "U4",
+    "lambda": 0.75,
+    "seed": 6746671,
+    "timeout_seconds": 1800
+  },
+  {
+    "target_id": "U5_lambda_0.25",
+    "unit_id": "U5",
+    "lambda": 0.25,
+    "seed": 6688193,
+    "timeout_seconds": 1800
+  },
+  {
+    "target_id": "U5_lambda_0.5",
+    "unit_id": "U5",
+    "lambda": 0.5,
+    "seed": 7078808,
+    "timeout_seconds": 1800
+  },
+  {
+    "target_id": "U5_lambda_0.75",
+    "unit_id": "U5",
+    "lambda": 0.75,
+    "seed": 6977253,
+    "timeout_seconds": 1800
+  }
+]

@@ -1,0 +1,8 @@
+branch,boundary,comparison,max_absolute_change,unchanged
+M2,S0,transient_minus_static,0.0,True
+M2,S0,transient_minus_ablation,0.0,True
+M2,S1,transient_minus_static,0.0,True
+M3_NO_MMC,S0,transient_minus_static,0.0,True
+M3_NO_MMC,S0,transient_minus_ablation,0.0,True
+M3_NO_MMC,S1,transient_minus_static,0.0,True
+M3_NO_MMC,S1,transient_minus_ablation,0.0,True

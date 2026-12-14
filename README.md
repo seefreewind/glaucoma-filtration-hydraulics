@@ -1,42 +1,40 @@
-# Time-dependent hydraulic resistance and geometric sensitivity in glaucoma filtration surgery
+# Glaucoma filtration hydraulics — M2/M3 v2.0.0
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25050523.svg)](https://doi.org/10.5281/zenodo.25050523)
+Research code, source-qualified aggregate clinical data and frozen results for *Time-dependent hydraulic resistance and geometric sensitivity in glaucoma filtration surgery*.
 
-Research code, extracted aggregate clinical data and saved results accompanying the manuscript by Sisi Xu, Yu Zhang, Tiantian Zeng, Jiechen Liu and Ling Qiu.
+## Current analysis and historical version
 
-## Contents
+This version supersedes the historical MMC exposure-regression analysis. M2 uses nine studies, 17 study-level analysis arms, 1,648 baseline eyes, 17 anchors and 100 postoperative aggregate observations. M3 separately excludes GPS: eight studies, 15 arms, 1,509 eyes, 15 anchors and 90 observations. Neither branch samples MMC concentration or administration-route regression coefficients. The release contains 114 accepted fit records, 159 original attempt records (45 failures), 102 final numerically qualified scores, eight comparisons and 36 intermediate-temperature fit records.
 
-- `data/real/`: the clinical calibration dataset, with 117 records comprising 17 baseline anchors and 100 postoperative observations from nine studies and 17 treatment arms (1,648 analysed baseline eyes, not unique patients).
-- `specification/`: complete network and heterogeneity definitions, fixed-parameter provenance, source extraction rules, visit-specific sample-size qualifications and reproduction history.
-- `src/`, `revisions/`, `R4_1/`: analysis/model code and saved formal outputs, including six model summaries, all 85 accepted-fit diagnostic records and their recorded settings/seeds.
-- `frozen_results/`: predictive contributions, mean-displacement and SD diagnostics, paired exploratory outcomes and threshold sensitivity.
-- `Figure_Data/`, `Tables/`, `plotting_closure/` and other plotting directories: machine-readable figure/table data and plotting code.
+The unchanged historical metadata version1.0.0 is [GitHub tag1](https://github.com/seefreewind/glaucoma-filtration-hydraulics/tree/1), [Zenodo DOI10.5281/zenodo.25050523](https://doi.org/10.5281/zenodo.25050523). That version DOI does **not** identify this M2/M3 release. The [all-versions Zenodo record](https://doi.org/10.5281/zenodo.25050522) provides the archive version history. Refer to the version-specific DOI on the v2.0.0 release page after Zenodo synchronization. Old tags and commits remain available; old exposure, individual-risk, Month-60 and design-scan outputs are not current M2/M3 findings.
 
-Historical directory names are retained because the original scripts use them as relative execution dependencies. They do not denote alternative current manuscript conclusions. Full papers, manuscript drafts, credentials, local logs and large posterior arrays are not included.
+## Lightweight verification and figure regeneration
 
-## Quick verification without refitting
-
-Use Python 3.11 and a disposable checkout:
+Use Python3.11+ with numpy, pandas, scipy and matplotlib:
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements-verification.txt
-python verification.py
+python -m pip install -r requirements-light.txt
+python reproduce.py
 ```
 
-This verifies the SHA256 manifest, clinical and parameter counts, six saved model summaries, all 85 diagnostic records, 36 study-contribution contrasts and resistance-unit calculations. It regenerates core figures 1, 3, 4 and 5 and compares five plot-data tables to saved values. It writes only to `verification_output/`. It does not refit models or generate new virtual-eye simulations. Figure 2 is preserved through its source results/data rather than retrained.
+Run from a writable extracted checkout. The entry point verifies CANDIDATE_SHA256.json (the filename is retained for compatibility), checks eight differences/study SEs/numerical totals from the saved102 scores, checks frozen pooled RMSE/MAE/coverage and1536 posterior components, and redraws four main/two supplementary figures into reproduced/. No model fitting, new LOSO scoring, bridge integration or scientific simulation is performed.
 
-`REPRODUCTION_GUIDE.md` distinguishes Level 1 saved-result verification (tested) from Level 2 analysis replay and Level 3 full inference (commands/settings supplied, not rerun for this release). Full inference requires substantially more computation and regenerates the omitted posterior arrays.
+Tables/INDEX.json maps complete machine-readable TablesS1–S15 (S6 includes a separate qualification CSV). Tables/Table_S1_MMC_provenance.csv retains original provenance fields and appends explicitly named reconciliation fields. See source_reconciliation/SOURCE_RECONCILIATION.md for protocol-derived Ghanbarnia route margins, GPS six sponge cases, Maheshwari source discrepancies and Beckers patient/eye distinctions. No patient-level concentration-by-route joint distribution was invented. Model input tables omit disputed exposure columns; original extraction values are retained only for provenance.
 
-## Interpretation and provenance
+## Scope and limits
 
-The calibration collection was targeted, not a systematic review. Original exact search/extraction dates and complete screening history were not recoverable. Median proxies, model-adjusted intervals, reused group counts, bilateral eyes and missing-medication handling are qualified individually in `specification/`. Some retained historical extraction notes label AlHabash processing as a Wan conversion; the actual implementation retained the median as the mean proxy and used IQR/1.3489795 for SD. The closure extraction dictionary governs this interpretation.
+The code/ and src/ implementations, contracts/, numerical_records/, historical_index/ and ENVIRONMENT_RECORDED.json preserve production methods, seeds/configurations, accepted/rejected attempts and numerical qualification. Automatic historical sampling entry points must not be run for lightweight verification. Their original execution paths can require adaptation for a new machine.
 
-Mean-pressure prediction and geometric sensitivity are the principal findings. Independent hydraulic measurements are component-level evidence. Incomplete dispersion calibration, virtual-eye mean displacement and absence of independent population validation limit individual-risk interpretation. Paired direction in the release simulation follows the matched network structure; effect magnitudes depend on event thresholds and heterogeneity assumptions. No clinically validated safety or optimal release schedule is claimed.
+posterior_summaries/ contains lossless non-observation components from all12 full-data posterior fits, plus original NetCDF hashes; Tables/Table_S12_full_posteriors.csv contains1536 scalar/vector summaries. Raw full/held/failed/intermediate NetCDF chains are **not included**. Historical indexes locate original archive assets, rather than making those assets downloadable. This release supports frozen-result verification and figure regeneration; it does not claim that all raw chains are publicly archived or that the historical full MCMC pipeline was rerun on an independent machine.
 
-## Licence and citation
+Nominal90% interval coverage remains incomplete, especially early after surgery. Predictions condition on aggregate baseline and reported/imputed medication; individual-risk prediction and independent population validation have not been established.
 
-Original analysis/plotting code (`*.py`) is licensed under MIT (`LICENSE`). Author-created aggregate data compilations, saved result tables and documentation are licensed under CC BY 4.0 (`LICENSE-DATA`), to the extent of the authors' rights. Citations and extraction anchors identify the original published sources; this licence does not relicense source articles or third-party copyright. See `LICENSING.md` and `CITATION.cff`.
+## Files and licensing
 
-Repository: https://github.com/seefreewind/glaucoma-filtration-hydraulics. Version 1.0.0 (GitHub release tag `1`) is archived on Zenodo: https://doi.org/10.5281/zenodo.25050523. The all-versions DOI is https://doi.org/10.5281/zenodo.25050522. The archived scientific snapshot is commit `ea335fed2d896ac7b3859ebf39f03fe43ba40e0e`; the subsequent repository update adds citation links only. No manuscript acceptance or journal publication is implied.
+- Original code: MIT, licenses/LICENSE-CODE-MIT.txt (also LICENSE).
+- Author-created aggregate derived data/results/documentation: CC BY4.0, licenses/LICENSE-DATA-CC-BY-4.0.txt (also LICENSE-DATA), with source attribution and to the extent of the authors' rights.
+- Third-party source records retain original rights; full third-party papers and manuscript files are not redistributed.
+- CITATION.cff and .zenodo.json supply five-author version metadata. The record-level software license is MIT; aggregate-data/documentation licensing is separately stated.
+- VERSION_CHANGELOG.md, PUBLIC_CORRECTION_NOTICE.md and PUBLIC_RELEASE_DIFF.csv document the relationship to the historical analysis and the sealed submission attachment.
+
+Public repository: https://github.com/seefreewind/glaucoma-filtration-hydraulics

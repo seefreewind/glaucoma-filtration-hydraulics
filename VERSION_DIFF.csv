@@ -1,0 +1,5 @@
+version,definition,current_role
+H0 v1.0.0,historical exposure model,Preserved; not current inference
+M2,all 9 studies; no exposure regressions,Current primary
+M3_NO_MMC,8 studies; GPS excluded; no exposure regressions,Sensitivity; not external validation
+R1/R2/R3,12 segmented + 6 endpoint replacements,Final scores only from R3

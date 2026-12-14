@@ -1,0 +1,2 @@
+branch,boundary,study,comparison,transient_score,transient_MCSE,ablation_candidate_score,ablation_MCSE,candidate_difference,formal_difference,paired_MCSE,old_paired_error_proxy,relative_error_reduction,threshold,qualified
+M2,S1,INN005_BAKER2021_PANARELLI2024,transient_minus_ablation,-24.870385480811667,0.03226738733411365,-41.07042561292088,0.08714815630084767,16.200040132109212,16.200040132109212,0.09293000286240549,0.5514560827431734,0.8314824955776483,0.5,True

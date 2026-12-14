@@ -1,0 +1,15 @@
+{
+  "max_absolute_error": 2.837174051251168e-09,
+  "tolerance": 1e-06,
+  "reference_baseline": 25,
+  "rtm": 8,
+  "q": 2,
+  "p_sub": 2,
+  "H0_bleb_reference": "MMC0.4; source route-specific coefficient",
+  "M2_M3_bleb_reference": "population coefficients; no MMC terms; no study/arm effects",
+  "interval": "5th\u201395th joint posterior quantiles",
+  "time_days": [
+    1,
+    730
+  ]
+}

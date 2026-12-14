@@ -1,0 +1,10 @@
+quantity,independently_computed,previous_saved,absolute_difference,passed
+transient_score,-24.870385480811667,-24.870385480811667,0.0,True
+transient_MCSE,0.03226738733411365,0.03226738733411365,0.0,True
+ablation_original_score,-41.27083073082669,-41.27083073082669,0.0,True
+old_32_outer_block_MCSE,0.20908531274159792,0.20908531274159792,0.0,True
+old_single_vector_three_seed_SD,0.5092602074625743,0.5092602074625743,0.0,True
+old_ablation_error_proxy,0.550511241401187,0.550511241401187,0.0,True
+old_pair_score_difference,16.40044525001502,16.40044525001502,0.0,True
+old_paired_error_proxy,0.5514560827431734,0.5514560827431734,0.0,True
+critical_pair_threshold,0.5,0.5,0.0,True

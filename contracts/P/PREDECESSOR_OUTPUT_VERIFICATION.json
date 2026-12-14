@@ -1,0 +1,18 @@
+{
+  "initial_supplementary_check": {
+    "files": 33,
+    "mismatches": [],
+    "missing": [],
+    "passed": true,
+    "reference": "/Volumes/\u786c\u76d82/\u9752\u5149\u773c\u6ee4\u8fc7\u6a21\u578b\u8bc4\u4f30/revisions/BMMB_Final_Reference_Audit_and_Correction/Manifests/OUTPUT_SHA256.json",
+    "scope": "Additional preceding-reference-audit outputs beyond the8606historical manifest; this initial supplementary check occurred during full-fit phase, not before first fit."
+  },
+  "end": {
+    "files": 33,
+    "mismatches": [],
+    "missing": [],
+    "passed": true,
+    "reference": "/Volumes/\u786c\u76d82/\u9752\u5149\u773c\u6ee4\u8fc7\u6a21\u578b\u8bc4\u4f30/revisions/BMMB_Final_Reference_Audit_and_Correction/Manifests/OUTPUT_SHA256.json",
+    "scope": "Additional preceding-reference-audit outputs beyond the8606historical manifest; this initial supplementary check occurred during full-fit phase, not before first fit."
+  }
+}

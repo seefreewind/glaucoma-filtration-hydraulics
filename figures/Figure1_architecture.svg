@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="490.078951pt" height="229.682274pt" viewBox="0 0 490.078951 229.682274" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T18:55:19.802935</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 229.682274 
+L 490.078951 229.682274 
+L 490.078951 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 11.409952 150.725749 
+L 67.909476 150.725749 
+Q 71.299447 150.725749 71.299447 147.675894 
+L 71.299447 115.906569 
+Q 71.299447 112.856714 67.909476 112.856714 
+L 11.409952 112.856714 
+Q 8.019981 112.856714 8.019981 115.906569 
+L 8.019981 147.675894 
+Q 8.019981 150.725749 11.409952 150.725749 
+z
+" clip-path="url(#p91031f7bf5)" style="fill: #ffffff; stroke: #2469a0; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 90.509285 74.479369 
+L 152.65876 74.479369 
+Q 156.048732 74.479369 156.048732 71.429514 
+L 156.048732 48.5556 
+Q 156.048732 45.505745 152.65876 45.505745 
+L 90.509285 45.505745 
+Q 87.119313 45.505745 87.119313 48.5556 
+L 87.119313 71.429514 
+Q 87.119313 74.479369 90.509285 74.479369 
+z
+" clip-path="url(#p91031f7bf5)" style="fill: #ffffff; stroke: #2469a0; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 90.509285 148.184203 
+L 158.308713 148.184203 
+Q 161.698684 148.184203 161.698684 145.134348 
+L 161.698684 113.365023 
+Q 161.698684 110.315168 158.308713 110.315168 
+L 90.509285 110.315168 
+Q 87.119313 110.315168 87.119313 113.365023 
+L 87.119313 145.134348 
+Q 87.119313 148.184203 90.509285 148.184203 
+z
+" clip-path="url(#p91031f7bf5)" style="fill: #ffffff; stroke: #2469a0; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 90.509285 206.639761 
+L 158.308713 206.639761 
+Q 161.698684 206.639761 161.698684 203.589906 
+L 161.698684 175.6329 
+Q 161.698684 172.583045 158.308713 172.583045 
+L 90.509285 172.583045 
+Q 87.119313 172.583045 87.119313 175.6329 
+L 87.119313 203.589906 
+Q 87.119313 206.639761 90.509285 206.639761 
+z
+" clip-path="url(#p91031f7bf5)" style="fill: #ffffff; stroke: #168b83; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 183.733498 150.725749 
+L 245.882974 150.725749 
+Q 249.272945 150.725749 249.272945 147.675894 
+L 249.272945 115.906569 
+Q 249.272945 112.856714 245.882974 112.856714 
+L 183.733498 112.856714 
+Q 180.343527 112.856714 180.343527 115.906569 
+L 180.343527 147.675894 
+Q 180.343527 150.725749 183.733498 150.725749 
+z
+" clip-path="url(#p91031f7bf5)" style="fill: #ffffff; stroke: #2469a0; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'" transform="translate(25.530105 129.408907)">Anterior</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'" transform="translate(18.701276 137.810821)">chamber · P</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'" transform="translate(11.409952 82.160319)">Net inflow q(t)</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'" transform="translate(11.409952 91.761882)">2.5 exp(−0.14 m) − 0.5</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 39.659714 98.84731 
+Q 39.659714 105.741281 39.659714 111.517219 
+" style="fill: none; stroke: #747c86; stroke-linecap: round"/>
+    <path d="M 41.259714 108.317219 
+L 39.659714 111.517219 
+L 38.059714 108.317219 
+" style="fill: none; stroke: #747c86; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'" transform="translate(91.191444 57.610506)">Native resistance</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'" transform="translate(112.244491 66.011873)">R_TM</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 41.040821 113.186165 
+Q 65.085139 87.948891 88.358251 63.521086 
+" style="fill: none; stroke: #747c86; stroke-linecap: round"/>
+    <path d="M 84.992512 64.734263 
+L 88.358251 63.521086 
+L 87.309349 66.941584 
+" style="fill: none; stroke: #747c86; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 157.483842 61.26333 
+Q 200.6839 61.26333 242.765924 61.26333 
+" style="fill: none; stroke: #747c86; stroke-linecap: round"/>
+    <path d="M 239.565924 59.66333 
+L 242.765924 61.26333 
+L 239.565924 62.86333 
+" style="fill: none; stroke: #747c86; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="180.908522" y="51.097146" transform="rotate(-0 180.908522 51.097146)">P_ev = 9 mmHg</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'" transform="translate(96.255327 126.828533)">Lumen R_lumen</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'" transform="translate(97.340327 135.308103)">∥ bypass G_b(t)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'" transform="translate(96.639233 187.229079)">Trabeculectomy</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'" transform="translate(101.868999 195.630993)">flap R_flap(t)</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 72.734557 132.426618 
+Q 76.383184 132.426618 78.913778 132.426618 
+" style="fill: none; stroke: #747c86; stroke-linecap: round"/>
+    <path d="M 75.713778 130.826618 
+L 78.913778 132.426618 
+L 75.713778 134.026618 
+" style="fill: none; stroke: #747c86; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 79.643196 134.378073 
+Q 84.859038 157.840753 89.83226 180.212042 
+" style="fill: none; stroke: #747c86; stroke-linecap: round"/>
+    <path d="M 90.699712 176.741087 
+L 89.83226 180.212042 
+L 87.575967 177.435507 
+" style="fill: none; stroke: #747c86; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 163.132415 129.885072 
+Q 169.609656 129.885072 174.968864 129.885072 
+" style="fill: none; stroke: #747c86; stroke-linecap: round"/>
+    <path d="M 171.768864 128.285072 
+L 174.968864 129.885072 
+L 171.768864 131.485072 
+" style="fill: none; stroke: #747c86; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 161.796827 186.451379 
+Q 169.608667 164.195802 177.050218 142.99516 
+" style="fill: none; stroke: #747c86; stroke-linecap: round"/>
+    <path d="M 174.480692 145.484645 
+L 177.050218 142.99516 
+L 177.50009 146.544472 
+" style="fill: none; stroke: #747c86; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle" x="214.808236" y="133.609864" transform="rotate(-0 214.808236 133.609864)">Bleb R_b(t)</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 250.70702 132.426618 
+Q 264.245733 132.426618 276.666411 132.426618 
+" style="fill: none; stroke: #747c86; stroke-linecap: round"/>
+    <path d="M 273.466411 130.826618 
+L 276.666411 132.426618 
+L 273.466411 134.026618 
+" style="fill: none; stroke: #747c86; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="178.083546" y="170.549808" transform="rotate(-0 178.083546 170.549808)">P_sub = 2 mmHg</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #747c86" x="82.034356" y="221.380728" transform="rotate(-0 82.034356 221.380728)">Surgical alternatives share the downstream bleb</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="5.76" y="12.598594" transform="rotate(-0 5.76 12.598594)">a  Current hydraulic architecture</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="307.757941" y="34.831251" transform="rotate(-0 307.757941 34.831251)">S0 · signed linear native flow</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="307.757941" y="61.26333" transform="rotate(-0 307.757941 61.26333)">Q_TM = (P − 9) / R_TM</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="307.757941" y="93.795119" transform="rotate(-0 307.757941 93.795119)">S1 · nonnegative native flow</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="307.757941" y="120.227197" transform="rotate(-0 307.757941 120.227197)">Q_TM = max[(P − 9) / R_TM, 0]</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'" transform="translate(307.757941 163.399723)">Three surgical-pathway formulations</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'" transform="translate(307.757941 176.199723)">Transient · Static · Equal-resistance</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'" transform="translate(307.757941 186.792223)"/>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'" transform="translate(307.757941 202.574723)">M2: all nine studies</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'" transform="translate(307.757941 215.374723)">M3: GPS excluded</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="307.757941" y="12.598594" transform="rotate(-0 307.757941 12.598594)">b  Native-outflow conditions</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p91031f7bf5">
+   <rect x="5.76" y="20.598594" width="282.497616" height="203.32368"/>
+  </clipPath>
+ </defs>
+</svg>

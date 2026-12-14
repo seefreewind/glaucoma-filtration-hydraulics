@@ -1,0 +1,18 @@
+{
+  "Table_S1_MMC_provenance.csv": "ALL_17_ARMS_MMC_PROVENANCE.csv",
+  "Table_S2_clinical_data.csv": null,
+  "Table_S3_GPS_registry.csv": "GPS_MMC_REGISTRY_EXTRACTION.csv",
+  "Table_S4_accepted_fits.csv": "MMC_CORRECTED_MODEL_DIAGNOSTICS.csv",
+  "Table_S5_all_attempts.csv": "MCMC_ALL_ATTEMPTS.csv",
+  "Table_S6_scores.csv": "FINAL_102_SCORES.csv",
+  "Table_S6_qualification.csv": "FINAL_102_FOLD_SCORE_QUALIFICATION.csv",
+  "Table_S7_segmented_scores.csv": "SEGMENTED_CELL_QUALIFICATION.csv",
+  "Table_S8_temperature_fits.csv": "TEMPERED_MCMC_DIAGNOSTICS.csv",
+  "Table_S9_study_contributions.csv": "FINAL_STUDY_CONTRIBUTION_SENSITIVITY.csv",
+  "Table_S10_stratified_metrics.csv": "LOSO_TIME_PROCEDURE_STUDY_METRICS.csv",
+  "Table_S11_coverage.csv": "Figure2_coverage.csv",
+  "Table_S12_full_posteriors.csv": "FULL_POSTERIOR_EQUAL_TAIL.csv",
+  "Table_S13_geometry.csv": "M2_M3_geometry.csv",
+  "Table_S14_day_ratios.csv": null,
+  "Table_S15_benchmark.csv": "Figure4_published_benchmark.csv"
+}

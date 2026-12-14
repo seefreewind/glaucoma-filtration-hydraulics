@@ -1,0 +1,1 @@
+{"issue":"AppleDouble metadata matched wildcard in final segment-weight audit","scientific_scoring_affected":false,"fix":"skip ._ metadata entries; preserve initial error log","MCMC_retries":0}

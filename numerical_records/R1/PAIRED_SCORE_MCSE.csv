@@ -1,0 +1,9 @@
+branch,boundary,comparison,difference,MCSE,qualified
+M2,S0,transient_minus_static,0.4458868168620427,0.04461251147904882,True
+M2,S0,transient_minus_ablation,2.9648201245834613,0.07463797328210853,True
+M2,S1,transient_minus_static,0.34446911714380946,0.08081224035586329,True
+M2,S1,transient_minus_ablation,2.9329890997653436,0.10751051133387479,True
+M3_NO_MMC,S0,transient_minus_static,-0.8907648953464431,0.03505356727492896,True
+M3_NO_MMC,S0,transient_minus_ablation,1.2856777237601875,0.05091434017060635,True
+M3_NO_MMC,S1,transient_minus_static,-0.9585006300503238,0.03900217264259564,True
+M3_NO_MMC,S1,transient_minus_ablation,1.2950540992028365,0.04729205328358252,True

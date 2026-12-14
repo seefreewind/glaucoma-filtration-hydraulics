@@ -1,0 +1,9 @@
+# 零新增拟合资格
+
+| branch   | boundary   | study                          | model    | scoring_method           |   original_score |   revised_candidate_score |   revised_formal_score |   original_error_proxy |   revised_MCSE |   chain_range |   seed_range |   minimum_contribution_ESS |   maximum_chain_share |   minimum_bridge_overlap0 |   minimum_bridge_overlap1 | qualification_thresholds                                                                                                                                    | qualified   |
+|:---------|:-----------|:-------------------------------|:---------|:-------------------------|-----------------:|--------------------------:|-----------------------:|-----------------------:|---------------:|--------------:|-------------:|---------------------------:|----------------------:|--------------------------:|--------------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------|
+| M2       | S1         | INN005_BAKER2021_PANARELLI2024 | ablation | EXISTING_ENDPOINT_BRIDGE |     -41.27083073 |              -41.07042561 |           -41.07042561 |             0.55051124 |     0.08714816 |    0.31993647 |   0.00355542 |              2200.30417479 |            0.32165946 |                0.01015704 |                0.01015704 | cell MCSE<=0.25;chain range<=1;seed range<=0.5;contribution ESS>=100;max chain share<=0.6;fixed point<200;root agreement<1e-7;original MCMC gates unchanged | True        |
+
+端点桥接三种子及四链/八非重叠半链根均保留于端点表。贡献ESS与参数MCMC ESS不同；所有内层向量共享原外层后验，不能当作独立后验抽样。共同臂预处理相等、两臂完整留出、16术后行、五个标准正态非中心化坐标增广、全数据固定随机效应前向见FORWARD_PREPROCESSING_WITNESS.csv和AUGMENTATION_MAP.csv。共同先验及Jacobian在同一参数化下相消，q1/q0=全研究联合似然。未删高贡献样本，不把逐观测边际评分相加，不用端点1或温度后验替换真实LOSO预测。
+
+单元合格则没有温度采样；温度合同与NOT_EXECUTED登记保留，不能把未执行结果填成0误差。

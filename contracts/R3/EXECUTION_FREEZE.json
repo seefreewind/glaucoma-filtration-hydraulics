@@ -1,0 +1,13 @@
+{
+  "code/history.py": "696529f14ff72748aaa2813ccaea6c7df3df0bfbd4cc07d0b209d39645d5a357",
+  "code/bridge.py": "69e70cd3917e1656854366487998129e9a34014e3a0d5d460be478d48e8623c3",
+  "code/tests.py": "e036ead1b03844c9b24f4f32e0f89a5bb0063fec9ed3f0c7e89a4a15afcee38c",
+  "code/tests_tempered.py": "a9065c00fcd85c1c2d48b7156ab28cf7d01abbd7dc74187fe2d715c9039f6b9e",
+  "code/seal.py": "0281fada74f68a29fd8eb80cc6cb2f266d50ddb55dd5ac7e9e8c1526f1a9afcb",
+  "code/tempered_fit.py": "f64a55e4a58b09431a4ffc3d3caf0c8e2b6d07ae2f249fbbab6af9b4fd5952ef",
+  "code/segmented.py": "2ebac7b96277d9ddef605ab983172687c27615fcc61fd18efd8e9b8bc4cf934c",
+  "code/temperature_queue.py": "e7966b9632a8c6d702958d398bc25a19324fca6af2032ba946900c28ad6207ae",
+  "code/zero.py": "aa8ef58d62913b8e0e3fc297dcbdef543d79c6146d53709008a7bec675847410",
+  "code/p0.py": "41a83d4a36470fac43dd67eb73c067a08b80532da39223fc62c868ca89a8bb4c",
+  "Reports/SINGLE_COMPARATOR_TEMPERATURE_CONTRACT.md": "f51360d6a230fb8afe4fa22ffb498e38e982b5e87ba8837bc5a6936daadb31c2"
+}

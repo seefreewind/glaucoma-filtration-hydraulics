@@ -1,0 +1,15 @@
+# Conditional mass-balance feasibility of GPS marginals
+
+This additional source-consistency calculation was completed during the refitting phase, after the prefit source CSV and model-choice contract were frozen. It does not change those frozen counts, the chosen M2primary/M3_NO_MMCsecondary routes, priors or any fitted input. It strengthens the already recorded SOURCE_CONFLICT and explains why the recovered registry categories cannot be promoted to validated final injection exposure. No core IOP discrepancy is identified.
+
+Assume, solely for a consistency test, that concentration means final administeredmg/mL,volume means the corresponding injectedmL,and the absolute-dose category40 means40µg(total),as the paper's predominant dose wording suggests. These assumptions are NOT established: the registry dose description literally saysµg/mL, and sponge volume need not equal an absorbed dose. Under these assumptions,D=1000CV. Concentration0.4andvolume0.2would give80µg,not40µg.
+
+For any two marginal setsA,B inNsubjects, overlap≥max(0,nA+nB−N). This is a Fréchet/pigeonhole bound, without independence or a fabricated joint allocation.
+
+XEN has61in category0.4and45in category0.2mL. Among94MMCusers the necessary overlap is≥12; even across all95subjects it is≥11. Registry reports93in dose category40 and1inOtherdose; at most1exposed subject (or2of the fullcohort) is outside category40. Therefore the three marginals cannot all describe the same undiluted final-concentration/injected-volume/total-dose quantities. Using the full95denominator still leaves at least9subjects incompatible with those simultaneous assumptions. The original paper's93×40µgand1×20µg also cannot resolve that by assigning a singleOtherdose.
+
+Trab has25in concentration0.4and25involume0.2mL. Necessary overlap is≥7among43MMCusers (≥6among44subjects),while only2MMCusers (3fullcohort) lie outside the41reported dose40category. This conditional interpretation also fails. Mixed sponge/injection routes further undermine equating every reportedvolume with injectedvolume or absorbed dose.
+
+Possible explanations include stock-versus-final concentration, dilution/combined volume, heterogeneous form-field definitions, dose-field unit labeling or data entry. No explanation is identified as fact. Do not silently choose a dilution factor, reinterpret a patient's values or replace source entries. Recovering the true exposure would require clarifying sponsor/CRF or individual-level information. The official public categories remain valid as reported registry values, with this unresolved physical-mapping limitation.
+
+The conditional known-category means0.329787/0.321951are arithmetic summaries of reported categories only, not validated final injection concentration or tissue exposure. This is a reason to retain the MMC-independent hydraulic route, not evidence that the eye-pressure outcomes themselves are false. Raw registryJSON, extracted CSV and frozen17armsource table remain byte-identical. See GPS_MARGINAL_MASS_BALANCE_BOUNDS.csv for all four explicit bounds.

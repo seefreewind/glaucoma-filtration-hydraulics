@@ -1,0 +1,7 @@
+{
+  "unix": 1796962307.518235,
+  "plan_sha256": "a247cf1082d69cb55906d55820fa020e7aba9360da9f8561e27ea191963e9194",
+  "code_sha256": "061dc16f6db9435cb582764baf54e5bb934ffaa18e5d9afab51950809a97e187",
+  "selection": "study/model repeat lpd range >1.0; then all models in affected study/branch/boundary",
+  "scope": "12 folds, 3seeds, 128 and512 random-effect vectors per existing posterior draw; no new fit"
+}

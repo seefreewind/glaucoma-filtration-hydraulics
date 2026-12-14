@@ -1,0 +1,35 @@
+[
+  {
+    "target_id": "C1_lambda_0.25",
+    "unit_id": "C1",
+    "branch": "M2",
+    "boundary": "S1",
+    "study": "INN005_BAKER2021_PANARELLI2024",
+    "model": "ablation",
+    "temperature": 0.25,
+    "seed": 6263152,
+    "timeout_seconds": 1800
+  },
+  {
+    "target_id": "C1_lambda_0.5",
+    "unit_id": "C1",
+    "branch": "M2",
+    "boundary": "S1",
+    "study": "INN005_BAKER2021_PANARELLI2024",
+    "model": "ablation",
+    "temperature": 0.5,
+    "seed": 6373050,
+    "timeout_seconds": 1800
+  },
+  {
+    "target_id": "C1_lambda_0.75",
+    "unit_id": "C1",
+    "branch": "M2",
+    "boundary": "S1",
+    "study": "INN005_BAKER2021_PANARELLI2024",
+    "model": "ablation",
+    "temperature": 0.75,
+    "seed": 6176453,
+    "timeout_seconds": 1800
+  }
+]

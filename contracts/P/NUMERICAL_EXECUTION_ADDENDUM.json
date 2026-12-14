@@ -1,0 +1,16 @@
+{
+  "unix": 1796959687.303335,
+  "frozen_worker_sha256": "ee0f0cbb58bd85b87969f8c1860d7be9655ae0dfbb5f7ba2100412c38cbce2e3",
+  "extension": [
+    [
+      8000,
+      0.995
+    ],
+    [
+      12000,
+      0.995
+    ]
+  ],
+  "scope": "uniform diagnostic-only escalation; original frozen contract unchanged",
+  "addendum_sha256": "280bdb0f5d7798a9914de10eef907689cd7f6fae3309786b73d57bb0ae6d7be0"
+}

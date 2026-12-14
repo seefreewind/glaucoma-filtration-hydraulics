@@ -1,0 +1,3 @@
+# Public version verification —11December2026
+
+Fresh official ZenodoAPI record:10.5281/zenodo.25050523,metadata version1.0.0,concept10.5281/zenodo.25050522. GitHub connector read-only repository lookup succeeded; release/tag endpoints are not exposed by that connector and were read using authenticated local ghAPI. Current GitHub release tag is `1` (not a tag literally namedv1.0.0); its target isea335fed2d896ac7b3859ebf39f03fe43ba40e0e. This corresponds to Zenodo'smetadata version1.0.0. Raw API responses retained inwork/. Unauthenticated GitHubREST returned403, then authenticated read succeeded. No repository or Zenodo mutation. The previous archive payload verification is cited as historical, not rerun in this remediation.

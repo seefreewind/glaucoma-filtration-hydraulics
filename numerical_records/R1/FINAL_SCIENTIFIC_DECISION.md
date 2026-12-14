@@ -1,0 +1,5 @@
+# Final unique scientific decision
+
+**LIMITED_NUMERICAL_REMEDIATION_REQUIRED**
+
+Maheshwari全部12单元已通过固定三温度分段桥接，MCSE为0.007至0.079；完成36个唯一中间温度拟合，另有一次未保存后验的技术中断并以相同种子重启。候选M2/M3总预测优势方向仍保留，但其他保存资产核查仅85/90单元通过；INN005及Katakami两个研究共5个保留联合评分未达到预设精度、链稳定或原评分一致性门槛。这五个非Maheshwari评分的数值资格是当前唯一剩余阻断，尚不具备全套正式预测证据的科学改写资格。下一轮建议仅针对这五单元，先使用已有端点核查、零新拟合；若不足，预先冻结最多三个温度/单元、合计15个唯一新目标及原有门槛，无诊断失败重试。本轮不执行该追加计算，详见BOUNDED_REMAINING_SCORE_REMEDIATION_PROPOSAL.md。

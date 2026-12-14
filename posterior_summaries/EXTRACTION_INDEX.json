@@ -1,0 +1,122 @@
+[
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "transient",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/transient_FULL.nc",
+    "source_sha256": "d076793a82e09178f071b049f6c622cca8fb79ace932817434ffd5158960b3d3",
+    "extracted_file": "posterior_summaries/M2_S0_transient.npz",
+    "extracted_sha256": "5b7d221ac1ac77357084356b9a9ddcc5ee5cec510577ee4cfb6deb898f456a4e",
+    "omitted_component": "mu_iop only; no rounding"
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "static",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/static_FULL.nc",
+    "source_sha256": "9b6f73a0f500ae7b14a07e35177aa1d1b14023cb640094566d0a86beaf72d57d",
+    "extracted_file": "posterior_summaries/M2_S0_static.npz",
+    "extracted_sha256": "4950345c9fa20b00c00a60da32d591ae188854306811a837860b368d9132840c",
+    "omitted_component": "mu_iop only; no rounding"
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "ablation",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/ablation_FULL.nc",
+    "source_sha256": "aa6bfdcc89a8253bf76b9667725d9e0568691893f6466e1f1b6f61c9ea6ff4da",
+    "extracted_file": "posterior_summaries/M2_S0_ablation.npz",
+    "extracted_sha256": "2079d4a6543a3ac3082d4d96bf8fc0128d29bf48a66fbd48ea21235283f0abfc",
+    "omitted_component": "mu_iop only; no rounding"
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "transient",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/transient_FULL.nc",
+    "source_sha256": "a0205da38b3c51aad524e87a290d816bda7f34df145da2dd9dd37b6c821e6669",
+    "extracted_file": "posterior_summaries/M2_S1_transient.npz",
+    "extracted_sha256": "56998d44e493d2b17a7732e6ddf3cf0131b290369ab630301f3641de95d50449",
+    "omitted_component": "mu_iop only; no rounding"
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "static",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/static_FULL.nc",
+    "source_sha256": "e182b6dc4181c5eea484bbf0ce8df01d8b35baf6b62275ddd840e8063f46310b",
+    "extracted_file": "posterior_summaries/M2_S1_static.npz",
+    "extracted_sha256": "1ab1ab9371623aa3deae58059a927ae8d291da785bb14683166721eb5dbe0053",
+    "omitted_component": "mu_iop only; no rounding"
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "ablation",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/ablation_FULL.nc",
+    "source_sha256": "956424c11c5bbd6f87453fbd69713fd2e91c298d7c1f56f53bb552614cb0fdc1",
+    "extracted_file": "posterior_summaries/M2_S1_ablation.npz",
+    "extracted_sha256": "df59e75f27dc9a8f57f05bc39047f91a8e72f8c7c3da045317b32b24d14dd6b0",
+    "omitted_component": "mu_iop only; no rounding"
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "transient",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/transient_FULL.nc",
+    "source_sha256": "3b02a096bb8b0c0de446a4d9b41278609d0a6a2cc901b54a7fa63652e01e3f21",
+    "extracted_file": "posterior_summaries/M3_NO_MMC_S0_transient.npz",
+    "extracted_sha256": "487d05863b24c5ad84d2419860d9f7c64fb85fa0dc1e7748d73d7474480cfdb8",
+    "omitted_component": "mu_iop only; no rounding"
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "static",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/static_FULL.nc",
+    "source_sha256": "a9246f56bee8bbf73c898447d628a657784765e70eb0fbbe602189d687daf2a2",
+    "extracted_file": "posterior_summaries/M3_NO_MMC_S0_static.npz",
+    "extracted_sha256": "825b4509c1a94d305b97222266162ed00bafa1d7134acd7115ac678686c37d26",
+    "omitted_component": "mu_iop only; no rounding"
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "ablation",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/ablation_FULL.nc",
+    "source_sha256": "4385ff077c03cfbab55242001a0182eaf8e7389e9f1bd27f4ea15c39414f13e6",
+    "extracted_file": "posterior_summaries/M3_NO_MMC_S0_ablation.npz",
+    "extracted_sha256": "cb200bbf1d0b36b794bca68e586c40b3328d0020ff7fb1445e63b87eba01f74b",
+    "omitted_component": "mu_iop only; no rounding"
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "transient",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/transient_FULL.nc",
+    "source_sha256": "48c5cc8e73227a981a30fbade4c9cec9793fba75cec4d56354ab13ad4b4a8701",
+    "extracted_file": "posterior_summaries/M3_NO_MMC_S1_transient.npz",
+    "extracted_sha256": "9b633744e3c9b012b52395cca73fd6d863bd76b64a9146cc5e34f948aa49028f",
+    "omitted_component": "mu_iop only; no rounding"
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "static",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/static_FULL.nc",
+    "source_sha256": "bfad26ad9927c16c607daac7383ac5ce704e0bfe1a64628e6f4607553fce9055",
+    "extracted_file": "posterior_summaries/M3_NO_MMC_S1_static.npz",
+    "extracted_sha256": "acad513bec5a15a6d26312305c238cfb3d01bb0adbdaf58a66281b2c3c74a6b8",
+    "omitted_component": "mu_iop only; no rounding"
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "ablation",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/ablation_FULL.nc",
+    "source_sha256": "00e536dd71b3c0449e2a84f75abbd4c546ba972441ac02c7161d0c69d19d525d",
+    "extracted_file": "posterior_summaries/M3_NO_MMC_S1_ablation.npz",
+    "extracted_sha256": "1263340d91fec701a0439a7bd21093f43a7e889e67a7514575dc7c2e9e83974e",
+    "omitted_component": "mu_iop only; no rounding"
+  }
+]

@@ -1,7 +1,7 @@
-.venv/
+._*
+.DS_Store
 __pycache__/
 *.pyc
-.DS_Store
-._*
-verification_output/
-/outputs/
+reproduced/
+.venv/
+.env

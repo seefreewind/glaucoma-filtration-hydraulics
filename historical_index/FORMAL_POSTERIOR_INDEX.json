@@ -1,0 +1,1142 @@
+[
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "transient",
+    "held": "ALHABASH_2025_40932893",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/transient_ALHABASH_2025_40932893.nc",
+    "sha256": "82ed0a50f4906d28f148a634fce679732fc0df395e86404c350f07a7e982eb7e",
+    "bytes": 19624616,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "transient",
+    "held": "BECKERS_2022_34329772",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/transient_BECKERS_2022_34329772.nc",
+    "sha256": "dcecbb2cb1b9c796589b1af5dc9e7274b0a28629a957d1312f42104444d75aeb",
+    "bytes": 36027429,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "transient",
+    "held": "FULL",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/transient_FULL.nc",
+    "sha256": "d076793a82e09178f071b049f6c622cca8fb79ace932817434ffd5158960b3d3",
+    "bytes": 20926021,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "transient",
+    "held": "GHANBARNIA_2026_41638527",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/transient_GHANBARNIA_2026_41638527.nc",
+    "sha256": "9f27cc981cebea01906c16e68230f80dd31c813ea8e1967f37b38edf17e64b23",
+    "bytes": 18838417,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "transient",
+    "held": "GUBSER_2023_38124210",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/transient_GUBSER_2023_38124210.nc",
+    "sha256": "74ff7850e2309f12c5796026194faf4f206253c71dd1906d66141dfb4f5ecfa6",
+    "bytes": 19063586,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "transient",
+    "held": "INN005_BAKER2021_PANARELLI2024",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/transient_INN005_BAKER2021_PANARELLI2024.nc",
+    "sha256": "959b27ec9cf903f80ca6550ba50dfb1c1bbb689ae812622ecf13a0a1fcb8bb19",
+    "bytes": 18115677,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "transient",
+    "held": "KATAKAMI_2026_42217148",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/transient_KATAKAMI_2026_42217148.nc",
+    "sha256": "055e0593efa224030648b3c268b14907bd7f5f05d0de2eaa04e79e37634f0ade",
+    "bytes": 19071655,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "transient",
+    "held": "MAHESHWARI_2024_37968512",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/transient_MAHESHWARI_2024_37968512.nc",
+    "sha256": "7730e255727dce0de0af08d14da51ef23cba5f04b54586b47199e7bb217f33c2",
+    "bytes": 18108518,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "transient",
+    "held": "PAPAZOGLOU_2026_43091098",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/transient_PAPAZOGLOU_2026_43091098.nc",
+    "sha256": "4bb356dde9c252c39290cc1738d1d275cfbecbc60796e24141f9ba45f85707e6",
+    "bytes": 18826860,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "transient",
+    "held": "SHEYBANI_2023_36972738",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/transient_SHEYBANI_2023_36972738.nc",
+    "sha256": "41f500baac9f986676aee7f6b0f2f655e9f4fccea79a6ff87c5917730e26ab19",
+    "bytes": 37486660,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "static",
+    "held": "ALHABASH_2025_40932893",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/static_ALHABASH_2025_40932893.nc",
+    "sha256": "8081a4a9fce2bd7cd871a2bb5b64ad14cb5a4581daefacc1cc98f7a37f95072c",
+    "bytes": 19254477,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "static",
+    "held": "BECKERS_2022_34329772",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/static_BECKERS_2022_34329772.nc",
+    "sha256": "557b969c9801ebe8b015db391a2d0b259cca4ff0977fb4a86650152ad33f05ad",
+    "bytes": 17743804,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "static",
+    "held": "FULL",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/static_FULL.nc",
+    "sha256": "9b6f73a0f500ae7b14a07e35177aa1d1b14023cb640094566d0a86beaf72d57d",
+    "bytes": 20562102,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "static",
+    "held": "GHANBARNIA_2026_41638527",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/static_GHANBARNIA_2026_41638527.nc",
+    "sha256": "c21d07789c01918df56061a090c6111bad34e3d30197c7131a721101f4b06969",
+    "bytes": 18467674,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "static",
+    "held": "GUBSER_2023_38124210",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/static_GUBSER_2023_38124210.nc",
+    "sha256": "8ff7d8ba80dbf823c68032380f4b56f7a922ec09b175b656ba4f4bde75c21344",
+    "bytes": 18702941,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "static",
+    "held": "INN005_BAKER2021_PANARELLI2024",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/static_INN005_BAKER2021_PANARELLI2024.nc",
+    "sha256": "b6797a15fdad0bac6f7cbb209cc5ef6f7d2d720a275e20f45b23c40c5312f124",
+    "bytes": 17761675,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "static",
+    "held": "KATAKAMI_2026_42217148",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/static_KATAKAMI_2026_42217148.nc",
+    "sha256": "e2df9ef11142ca0c4b42c8947ba7fe7fea7964789948ac1b6be5b6957551c9c8",
+    "bytes": 18701398,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "static",
+    "held": "MAHESHWARI_2024_37968512",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/static_MAHESHWARI_2024_37968512.nc",
+    "sha256": "d26c2bebcbe70495897c477811a61cc57479e882599061d6014d759f877f1035",
+    "bytes": 17769595,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "static",
+    "held": "PAPAZOGLOU_2026_43091098",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/static_PAPAZOGLOU_2026_43091098.nc",
+    "sha256": "9eca4e0cba38792b21b3c38ea543c8d1e9d18f80b1fb066e78a251413d69eebf",
+    "bytes": 36738824,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "static",
+    "held": "SHEYBANI_2023_36972738",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/static_SHEYBANI_2023_36972738.nc",
+    "sha256": "c995d5149906f2baa1bc01e7d99aac2b077239a3c38fa7fe251bf37e68e57322",
+    "bytes": 18472753,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "ablation",
+    "held": "ALHABASH_2025_40932893",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/ablation_ALHABASH_2025_40932893.nc",
+    "sha256": "367639a0a5344c3dadf9b99e8fbb409a2299c2fdcbfe308f7154768930fa9a00",
+    "bytes": 38419789,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "ablation",
+    "held": "BECKERS_2022_34329772",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/ablation_BECKERS_2022_34329772.nc",
+    "sha256": "6470639013d173b64ed1a9b283387a6a25b6a6910fdf1d2af43c2706ad4da33c",
+    "bytes": 35359596,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "ablation",
+    "held": "FULL",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/ablation_FULL.nc",
+    "sha256": "aa6bfdcc89a8253bf76b9667725d9e0568691893f6466e1f1b6f61c9ea6ff4da",
+    "bytes": 40990186,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "ablation",
+    "held": "GHANBARNIA_2026_41638527",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/ablation_GHANBARNIA_2026_41638527.nc",
+    "sha256": "67d3389b8c2ad23d876017e003e779722f7b0923569584308ee4c3aa10935f10",
+    "bytes": 36890940,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "ablation",
+    "held": "GUBSER_2023_38124210",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/ablation_GUBSER_2023_38124210.nc",
+    "sha256": "73201bf31c3bd25d85a65a3d9e4bf8bd44f9ca6beee2193ecb7ad2ee948b5b2c",
+    "bytes": 37316708,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "ablation",
+    "held": "INN005_BAKER2021_PANARELLI2024",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/ablation_INN005_BAKER2021_PANARELLI2024.nc",
+    "sha256": "72bf8a012c9743f348c6d4f10417540a105669debf5d50bdd8c26bfc32549765",
+    "bytes": 17817456,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "ablation",
+    "held": "KATAKAMI_2026_42217148",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/ablation_KATAKAMI_2026_42217148.nc",
+    "sha256": "1f039b543bd41d915d3abdb4528fb8d28c5f57dd213d0b96d1ff875e11564f0f",
+    "bytes": 18765328,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "ablation",
+    "held": "MAHESHWARI_2024_37968512",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/ablation_MAHESHWARI_2024_37968512.nc",
+    "sha256": "a76004517076d57216b9fbbec73309e48240ea86c7e7240fc2ef1f10114fd9f2",
+    "bytes": 35485959,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "ablation",
+    "held": "PAPAZOGLOU_2026_43091098",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/ablation_PAPAZOGLOU_2026_43091098.nc",
+    "sha256": "2acd590797c6e0e83e260f5d6cc971ea58c1040e7ee9cb7b86d71c4bcd6e5afb",
+    "bytes": 36847001,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S0",
+    "model": "ablation",
+    "held": "SHEYBANI_2023_36972738",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S0/ablation_SHEYBANI_2023_36972738.nc",
+    "sha256": "3fd5889af71dbb2f45f7490a07c00e605f0ecbe5a94afede9d459eca5cbaf8d7",
+    "bytes": 36918002,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "transient",
+    "held": "ALHABASH_2025_40932893",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/transient_ALHABASH_2025_40932893.nc",
+    "sha256": "95315b3d1bb518c928cdc655e4c20da8ef362c93c1bf275fac6b1a231d8037c2",
+    "bytes": 19622569,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "transient",
+    "held": "BECKERS_2022_34329772",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/transient_BECKERS_2022_34329772.nc",
+    "sha256": "8702a170385cc7cb8b088e3b2f2e2e341a390928d1f978b749f52f1532c9374d",
+    "bytes": 18105180,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "transient",
+    "held": "FULL",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/transient_FULL.nc",
+    "sha256": "a0205da38b3c51aad524e87a290d816bda7f34df145da2dd9dd37b6c821e6669",
+    "bytes": 20927812,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "transient",
+    "held": "GHANBARNIA_2026_41638527",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/transient_GHANBARNIA_2026_41638527.nc",
+    "sha256": "1c21ef411633125e23979a106a67b9c9bfc950118a74b451d794fef57d3c1622",
+    "bytes": 18839391,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "transient",
+    "held": "GUBSER_2023_38124210",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/transient_GUBSER_2023_38124210.nc",
+    "sha256": "43dd05e4d9a6a95336779d36fae3b385b4b74da701add87dfc7899752f1e6f34",
+    "bytes": 37943581,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "transient",
+    "held": "INN005_BAKER2021_PANARELLI2024",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/transient_INN005_BAKER2021_PANARELLI2024.nc",
+    "sha256": "544176c9c192a3107c44ee87c687583bc7cd5cc14d7bcbb0693902d5a354e3a9",
+    "bytes": 36046103,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "transient",
+    "held": "KATAKAMI_2026_42217148",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/transient_KATAKAMI_2026_42217148.nc",
+    "sha256": "e5fd41937ca6f16b92d46a1bee6cf5c28f844723273c4749af7ba4adb5686019",
+    "bytes": 19071548,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "transient",
+    "held": "MAHESHWARI_2024_37968512",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/transient_MAHESHWARI_2024_37968512.nc",
+    "sha256": "264cfe63c41a4cde2c0b2025cf547a3f37b7583a49b5e536e55401686d6794f0",
+    "bytes": 18106134,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "transient",
+    "held": "PAPAZOGLOU_2026_43091098",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/transient_PAPAZOGLOU_2026_43091098.nc",
+    "sha256": "77d2152d448b15627f7479086c5351980ea47e0fe9dd7e303bef24df4c236692",
+    "bytes": 18827084,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "transient",
+    "held": "SHEYBANI_2023_36972738",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/transient_SHEYBANI_2023_36972738.nc",
+    "sha256": "1e34976826aa2f1221124174d9da2231bc6155a225293993dcfe2aa67d119bf4",
+    "bytes": 18833470,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "static",
+    "held": "ALHABASH_2025_40932893",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/static_ALHABASH_2025_40932893.nc",
+    "sha256": "e84cb82f6540f0ad5ad183afd9d27254572b8e3417faec77570202dc9a95190a",
+    "bytes": 19255450,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "static",
+    "held": "BECKERS_2022_34329772",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/static_BECKERS_2022_34329772.nc",
+    "sha256": "f657fac42e17b51c514be3c70c55e213c4a32d05412d270f9466b44fe720d45e",
+    "bytes": 35311872,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "static",
+    "held": "FULL",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/static_FULL.nc",
+    "sha256": "e182b6dc4181c5eea484bbf0ce8df01d8b35baf6b62275ddd840e8063f46310b",
+    "bytes": 20561320,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "static",
+    "held": "GHANBARNIA_2026_41638527",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/static_GHANBARNIA_2026_41638527.nc",
+    "sha256": "38bbd3209bbe5886f44caef85fa5fd4bd4f1c7ca2b804343127e844409213641",
+    "bytes": 18469099,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "static",
+    "held": "GUBSER_2023_38124210",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/static_GUBSER_2023_38124210.nc",
+    "sha256": "70c7021d2f61345e13c2de1e57adca881ffa3ec7883f92a8fb4a0787aaaf551d",
+    "bytes": 18702302,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "static",
+    "held": "INN005_BAKER2021_PANARELLI2024",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/static_INN005_BAKER2021_PANARELLI2024.nc",
+    "sha256": "d3abd4518dd5766c2b916cd93c28e7398909b06919df2d39ec5e2a4e9ec389c4",
+    "bytes": 17763520,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "static",
+    "held": "KATAKAMI_2026_42217148",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/static_KATAKAMI_2026_42217148.nc",
+    "sha256": "39f39fc5dabb396118756d1f3625276c647ea4d2a27f4b9dbc042d79737181e6",
+    "bytes": 18699965,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "static",
+    "held": "MAHESHWARI_2024_37968512",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/static_MAHESHWARI_2024_37968512.nc",
+    "sha256": "0c127fa9fcb417c1fc6a0c27bd75ac106c76838118dc13e02630788580a1b54c",
+    "bytes": 17767058,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "static",
+    "held": "PAPAZOGLOU_2026_43091098",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/static_PAPAZOGLOU_2026_43091098.nc",
+    "sha256": "58d02ff972b74a9664a06302d6265a139e0ccbf7094dc6582ea47c9fbf40ab54",
+    "bytes": 55066442,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "static",
+    "held": "SHEYBANI_2023_36972738",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/static_SHEYBANI_2023_36972738.nc",
+    "sha256": "e6d298906066c48b692314445f41f8c55f2dbaa78eabf4ead8c8f20b18490056",
+    "bytes": 18469968,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "ablation",
+    "held": "ALHABASH_2025_40932893",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/ablation_ALHABASH_2025_40932893.nc",
+    "sha256": "9d970a0632668ef175b26fba9cb67a2b83424702ba93ffccfbfeff56ec5272f9",
+    "bytes": 38418248,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "ablation",
+    "held": "BECKERS_2022_34329772",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/ablation_BECKERS_2022_34329772.nc",
+    "sha256": "f2efe8d5bb6e6e277998fc75ce7dcb1776300c745045652601ef690b8ae8cca7",
+    "bytes": 52973357,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "ablation",
+    "held": "FULL",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/ablation_FULL.nc",
+    "sha256": "956424c11c5bbd6f87453fbd69713fd2e91c298d7c1f56f53bb552614cb0fdc1",
+    "bytes": 40986387,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "ablation",
+    "held": "GHANBARNIA_2026_41638527",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/ablation_GHANBARNIA_2026_41638527.nc",
+    "sha256": "05f7d3b470c579051c441c0fc9776a30c6db1597300f854fa96f6701927a281c",
+    "bytes": 36894310,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "ablation",
+    "held": "GUBSER_2023_38124210",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/ablation_GUBSER_2023_38124210.nc",
+    "sha256": "7398361483d71d6ca9b6b325ed30c9f92a4caa13ddd37605645d1aada04da021",
+    "bytes": 37317595,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "ablation",
+    "held": "INN005_BAKER2021_PANARELLI2024",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/ablation_INN005_BAKER2021_PANARELLI2024.nc",
+    "sha256": "feecc38bf8daa10521fc31f165efe569b55d5f5f8b6404481426c1465b5300c9",
+    "bytes": 17818619,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "ablation",
+    "held": "KATAKAMI_2026_42217148",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/ablation_KATAKAMI_2026_42217148.nc",
+    "sha256": "f27802ca2a2e89b895451b32266691628be3322c40a1ecc7b98a8a17a05d0a64",
+    "bytes": 18766258,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "ablation",
+    "held": "MAHESHWARI_2024_37968512",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/ablation_MAHESHWARI_2024_37968512.nc",
+    "sha256": "1ebff7c220f321b355eae266c24313ecd67cb02a4941d296b8cdf943b0368691",
+    "bytes": 35483634,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "ablation",
+    "held": "PAPAZOGLOU_2026_43091098",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/ablation_PAPAZOGLOU_2026_43091098.nc",
+    "sha256": "68328efd6aaa74992a99febee894c980b4faf5dd5d71ed35c24d55a96c0303ff",
+    "bytes": 36846863,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M2",
+    "boundary": "S1",
+    "model": "ablation",
+    "held": "SHEYBANI_2023_36972738",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M2/S1/ablation_SHEYBANI_2023_36972738.nc",
+    "sha256": "5bb07e290044988c22b735aab216d3517e65525fad538344e69e6c7a16aba9cc",
+    "bytes": 73595760,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "transient",
+    "held": "ALHABASH_2025_40932893",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/transient_ALHABASH_2025_40932893.nc",
+    "sha256": "5e9638a9c3252131b07f4bdc677e7b54d6ff0c13b3ef4025c9a9bddc8f45a886",
+    "bytes": 17632611,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "transient",
+    "held": "BECKERS_2022_34329772",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/transient_BECKERS_2022_34329772.nc",
+    "sha256": "ce904a3f53ef8ec18c31001a827e6123f668d79da5881228c5f9ccf91c974e2d",
+    "bytes": 16065645,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "transient",
+    "held": "FULL",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/transient_FULL.nc",
+    "sha256": "3b02a096bb8b0c0de446a4d9b41278609d0a6a2cc901b54a7fa63652e01e3f21",
+    "bytes": 18835330,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "transient",
+    "held": "GHANBARNIA_2026_41638527",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/transient_GHANBARNIA_2026_41638527.nc",
+    "sha256": "6255abac3273065074eff1c5165c48ab6e975d12d9bfff54d9e50bcb63eacb13",
+    "bytes": 16769033,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "transient",
+    "held": "GUBSER_2023_38124210",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/transient_GUBSER_2023_38124210.nc",
+    "sha256": "5279fc624342f6812c49f572594c731dc4605c55699987f16f8d3fc23e8dc3fa",
+    "bytes": 17031161,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "transient",
+    "held": "INN005_BAKER2021_PANARELLI2024",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/transient_INN005_BAKER2021_PANARELLI2024.nc",
+    "sha256": "318df3becf70351047a432d13eb899b76eacf63e1e532087f3e0b7e6bb658d1b",
+    "bytes": 16069304,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "transient",
+    "held": "KATAKAMI_2026_42217148",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/transient_KATAKAMI_2026_42217148.nc",
+    "sha256": "df7e40e3c2907ca848ffd6a8eb2460d7cbc9aba8ce836165133ba0aafd82ce1c",
+    "bytes": 17038172,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "transient",
+    "held": "MAHESHWARI_2024_37968512",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/transient_MAHESHWARI_2024_37968512.nc",
+    "sha256": "f620e95f56f0fcfe472bab01db8396ff7f5242cee216460f20d83893c98fc79a",
+    "bytes": 31908102,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "transient",
+    "held": "PAPAZOGLOU_2026_43091098",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/transient_PAPAZOGLOU_2026_43091098.nc",
+    "sha256": "ae4397624a70f4f4f71dd5a4d4b0361e0d9c2ed56d03d862d9f4878c52bc4c80",
+    "bytes": 16763046,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "static",
+    "held": "ALHABASH_2025_40932893",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/static_ALHABASH_2025_40932893.nc",
+    "sha256": "ba9c7c7542c29a867a5326f354a717a76f8a80a120bc3a79a184930acdda2300",
+    "bytes": 17279846,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "static",
+    "held": "BECKERS_2022_34329772",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/static_BECKERS_2022_34329772.nc",
+    "sha256": "4db1e0fdd0b065f4ac9d922ed6aa463aabef3a1449e4f0911fe93a79556ad88c",
+    "bytes": 15713493,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "static",
+    "held": "FULL",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/static_FULL.nc",
+    "sha256": "a9246f56bee8bbf73c898447d628a657784765e70eb0fbbe602189d687daf2a2",
+    "bytes": 18471069,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "static",
+    "held": "GHANBARNIA_2026_41638527",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/static_GHANBARNIA_2026_41638527.nc",
+    "sha256": "a57094a60468e9f08ac42414893ea4a389a918215fb616a85404e8094114b591",
+    "bytes": 16410721,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "static",
+    "held": "GUBSER_2023_38124210",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/static_GUBSER_2023_38124210.nc",
+    "sha256": "1beaa958daa97d81d8347deb3faecaf08bed6873e050f70944f609c29e3f0d28",
+    "bytes": 16678781,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "static",
+    "held": "INN005_BAKER2021_PANARELLI2024",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/static_INN005_BAKER2021_PANARELLI2024.nc",
+    "sha256": "e6e6a4420d6b7c6ffc40724a53023b6e38a12c023bd982535752d1a6d7729973",
+    "bytes": 15721239,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "static",
+    "held": "KATAKAMI_2026_42217148",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/static_KATAKAMI_2026_42217148.nc",
+    "sha256": "2de5543a9ad52114181783a16fe935018106b1658ab323e43d70914b2f406785",
+    "bytes": 16684271,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "static",
+    "held": "MAHESHWARI_2024_37968512",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/static_MAHESHWARI_2024_37968512.nc",
+    "sha256": "cb8d85d6126d83ad4a143d38547e85877b34b1cf20aa89838c1e37535e489ce0",
+    "bytes": 15715823,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "static",
+    "held": "PAPAZOGLOU_2026_43091098",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/static_PAPAZOGLOU_2026_43091098.nc",
+    "sha256": "5921979bf234e5399dc34f31f0322b8465987d6ab61a80990aff0455b76f7291",
+    "bytes": 16404814,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "ablation",
+    "held": "ALHABASH_2025_40932893",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/ablation_ALHABASH_2025_40932893.nc",
+    "sha256": "3364fac0f1cf8dd8be0f531de4357fb211325fdd69ff532d7e41c2e725fb342a",
+    "bytes": 34504547,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "ablation",
+    "held": "BECKERS_2022_34329772",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/ablation_BECKERS_2022_34329772.nc",
+    "sha256": "b8a0a8663b7ddc839ba9b6022b3e73caea70622da617be72c59596fed8bfc3af",
+    "bytes": 15783305,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "ablation",
+    "held": "FULL",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/ablation_FULL.nc",
+    "sha256": "4385ff077c03cfbab55242001a0182eaf8e7389e9f1bd27f4ea15c39414f13e6",
+    "bytes": 36918399,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "ablation",
+    "held": "GHANBARNIA_2026_41638527",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/ablation_GHANBARNIA_2026_41638527.nc",
+    "sha256": "0bcc60986dfa31742fb4d3dde2a640be2d36791d19d7ce8145d39c9fba50995c",
+    "bytes": 32757819,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "ablation",
+    "held": "GUBSER_2023_38124210",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/ablation_GUBSER_2023_38124210.nc",
+    "sha256": "c7205853681602e7fb18c624fc2b306ae2155d979d4232934c85d25e3f27b7bb",
+    "bytes": 33312328,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "ablation",
+    "held": "INN005_BAKER2021_PANARELLI2024",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/ablation_INN005_BAKER2021_PANARELLI2024.nc",
+    "sha256": "b470c280f4fb0333a9a972af34ce456df696d06a287dd2a5e91526848f2dc4bd",
+    "bytes": 31423489,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "ablation",
+    "held": "KATAKAMI_2026_42217148",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/ablation_KATAKAMI_2026_42217148.nc",
+    "sha256": "80296bfd420f4e468f48dff650127f440a420d9832c677f66b0adc1aa28756fc",
+    "bytes": 16758465,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "ablation",
+    "held": "MAHESHWARI_2024_37968512",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/ablation_MAHESHWARI_2024_37968512.nc",
+    "sha256": "e57d078746e5ecb45b6b8520c98cd9c6c572d640b7c319a602790d291e31d343",
+    "bytes": 31384312,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S0",
+    "model": "ablation",
+    "held": "PAPAZOGLOU_2026_43091098",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S0/ablation_PAPAZOGLOU_2026_43091098.nc",
+    "sha256": "e25f398ab992c0b573e32a7e955cf6202c0c164555370c1884f34bbf2f6dc1b7",
+    "bytes": 32754246,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "transient",
+    "held": "ALHABASH_2025_40932893",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/transient_ALHABASH_2025_40932893.nc",
+    "sha256": "87586d26cda70bebe930c5909dbf289c66e1ad15e8318f303260268f1031616b",
+    "bytes": 17630605,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "transient",
+    "held": "BECKERS_2022_34329772",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/transient_BECKERS_2022_34329772.nc",
+    "sha256": "4fe8c02e8982330b0b95ca9a17fb93d4b040f2e0c5867d73ae7707713c5366b1",
+    "bytes": 31943075,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "transient",
+    "held": "FULL",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/transient_FULL.nc",
+    "sha256": "48c5cc8e73227a981a30fbade4c9cec9793fba75cec4d56354ab13ad4b4a8701",
+    "bytes": 18836229,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "transient",
+    "held": "GHANBARNIA_2026_41638527",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/transient_GHANBARNIA_2026_41638527.nc",
+    "sha256": "91818898a12b5d652ee123a4c722470bcf3b88f9bceb204f8a73b497c99ddbcf",
+    "bytes": 16770347,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "transient",
+    "held": "GUBSER_2023_38124210",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/transient_GUBSER_2023_38124210.nc",
+    "sha256": "60cc5688c8a5b024f5adb3a4ddaec3c8c050d39fb61b0765eaf702ab34f778b4",
+    "bytes": 17031013,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "transient",
+    "held": "INN005_BAKER2021_PANARELLI2024",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/transient_INN005_BAKER2021_PANARELLI2024.nc",
+    "sha256": "0913bf7038b495861fea91d4152de8a862bc8878fc6c4b61fa30822e72f29c7a",
+    "bytes": 16068661,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "transient",
+    "held": "KATAKAMI_2026_42217148",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/transient_KATAKAMI_2026_42217148.nc",
+    "sha256": "6c3be0b2bcfdc97adb0fcc47f09ebee8a6280d84c0db6016c6fdfa411c636404",
+    "bytes": 17038189,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "transient",
+    "held": "MAHESHWARI_2024_37968512",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/transient_MAHESHWARI_2024_37968512.nc",
+    "sha256": "01640c0c31dca2d7c656a1b6f08cabda994f66baf391922bdbaee98b08f28e20",
+    "bytes": 16062548,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "transient",
+    "held": "PAPAZOGLOU_2026_43091098",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/transient_PAPAZOGLOU_2026_43091098.nc",
+    "sha256": "84ccaa46c3fbc893999a91b18d0f88b0ed00d221810f095f1ee426697b68443f",
+    "bytes": 33311484,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "static",
+    "held": "ALHABASH_2025_40932893",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/static_ALHABASH_2025_40932893.nc",
+    "sha256": "7c045f6480ed5303d0bbe90eaa86786289b323da7c281dc75082befbeee8e25c",
+    "bytes": 17276881,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "static",
+    "held": "BECKERS_2022_34329772",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/static_BECKERS_2022_34329772.nc",
+    "sha256": "8061fe355eb21f25240f8d943e2f2b4e281741ed215cbd560f2495824185da94",
+    "bytes": 31249204,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "static",
+    "held": "FULL",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/static_FULL.nc",
+    "sha256": "bfad26ad9927c16c607daac7383ac5ce704e0bfe1a64628e6f4607553fce9055",
+    "bytes": 18471712,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "static",
+    "held": "GHANBARNIA_2026_41638527",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/static_GHANBARNIA_2026_41638527.nc",
+    "sha256": "35056c61c1c0b6b356e3d4aa0a9ac9401248239b469995ee267369e4f4363dc8",
+    "bytes": 16410180,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "static",
+    "held": "GUBSER_2023_38124210",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/static_GUBSER_2023_38124210.nc",
+    "sha256": "e5186664f95fe5c4b75a9224fb7ae56d097f751a083a98d20c48c7d7d9039ddf",
+    "bytes": 16678055,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "static",
+    "held": "INN005_BAKER2021_PANARELLI2024",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/static_INN005_BAKER2021_PANARELLI2024.nc",
+    "sha256": "80ffb0bcb0750763710fd16bcb715b60cc462682392c3905214420132e7918d6",
+    "bytes": 15719851,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "static",
+    "held": "KATAKAMI_2026_42217148",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/static_KATAKAMI_2026_42217148.nc",
+    "sha256": "2d977e215d4c9504c50ae09452bb457b8eac553c2cf83c403521d39ef512ecdf",
+    "bytes": 16684047,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "static",
+    "held": "MAHESHWARI_2024_37968512",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/static_MAHESHWARI_2024_37968512.nc",
+    "sha256": "14939d48979c6d94e27dc7ec32931602c62a327c374eedade71a3732ad9b175a",
+    "bytes": 15716735,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "static",
+    "held": "PAPAZOGLOU_2026_43091098",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/static_PAPAZOGLOU_2026_43091098.nc",
+    "sha256": "b78eca35f5bdf559108df2cbc675753535370a874b876b52cd3e8f70d53b221f",
+    "bytes": 32598026,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "ablation",
+    "held": "ALHABASH_2025_40932893",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/ablation_ALHABASH_2025_40932893.nc",
+    "sha256": "51e2715879384484c35dcc33f732400b10e4284997e06684e84c5b4376f5fd6a",
+    "bytes": 34508571,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "ablation",
+    "held": "BECKERS_2022_34329772",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/ablation_BECKERS_2022_34329772.nc",
+    "sha256": "a94598c5401853d758d00865d889a893be849170ebf6e2fc64f4b2eb08ffb734",
+    "bytes": 15781592,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "ablation",
+    "held": "FULL",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/ablation_FULL.nc",
+    "sha256": "00e536dd71b3c0449e2a84f75abbd4c546ba972441ac02c7161d0c69d19d525d",
+    "bytes": 36920108,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "ablation",
+    "held": "GHANBARNIA_2026_41638527",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/ablation_GHANBARNIA_2026_41638527.nc",
+    "sha256": "ff9133909fbd22c11edd8988489eb9479474fbece2d0e605d6ae314d94b71a66",
+    "bytes": 32761091,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "ablation",
+    "held": "GUBSER_2023_38124210",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/ablation_GUBSER_2023_38124210.nc",
+    "sha256": "14e542f9303223c7b000c4ebfe7f54d458fd59c05c0097df51ff84ccedf237c3",
+    "bytes": 49848933,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "ablation",
+    "held": "INN005_BAKER2021_PANARELLI2024",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/ablation_INN005_BAKER2021_PANARELLI2024.nc",
+    "sha256": "ea2b3e238dfd4915f8ac9da8fedc2cc88e91522c82c5a25c8a090ec2e1eac4dc",
+    "bytes": 15803413,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "ablation",
+    "held": "KATAKAMI_2026_42217148",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/ablation_KATAKAMI_2026_42217148.nc",
+    "sha256": "1206ea2075b39b03ef1e0143f7ed7fab387fd6aaef8be573cadb677a09f1616b",
+    "bytes": 16757342,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "ablation",
+    "held": "MAHESHWARI_2024_37968512",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/ablation_MAHESHWARI_2024_37968512.nc",
+    "sha256": "3ef910e0a415e61c1b1d98be9d4caab0e08dc674430fec66f8a1995afb9c1051",
+    "bytes": 31377687,
+    "raw_chain_included": false
+  },
+  {
+    "branch": "M3_NO_MMC",
+    "boundary": "S1",
+    "model": "ablation",
+    "held": "PAPAZOGLOU_2026_43091098",
+    "source": "revisions/BMMB_MMC_Covariate_Provenance_and_Robustness/results/M3_NO_MMC/S1/ablation_PAPAZOGLOU_2026_43091098.nc",
+    "sha256": "b4e2407a5c95f71ba1e8c49b3f588f0bccf241fc308bf70704e36d8686f9029e",
+    "bytes": 16480585,
+    "raw_chain_included": false
+  }
+]
